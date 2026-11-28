@@ -54899,3 +54899,53 @@ fecha_hora,liga,pregunta,opcion,probabilidad
 2026-11-28T18:03:29.025348,MLB,Will San Diego Padres advance to the World Series in the 2027 MLB Playoffs?,No,48.5
 2026-11-28T18:03:29.025354,MLB,Will Los Angeles Dodgers advance to the World Series in the 2027 MLB Playoffs?,Yes,56.99999999999999
 2026-11-28T18:03:29.025358,MLB,Will Los Angeles Dodgers advance to the World Series in the 2027 MLB Playoffs?,No,43.0
+2026-11-28T23:52:53.621985,NBA,Magic vs. Wizards,Magic,99.25
+2026-11-28T23:52:53.622009,NBA,Magic vs. Wizards,Wizards,0.75
+2026-11-28T23:52:53.622014,NBA,Nets vs. Hornets,Nets,82.5
+2026-11-28T23:52:53.622016,NBA,Nets vs. Hornets,Hornets,17.5
+2026-11-28T23:52:53.622020,NBA,Thunder vs. Bucks,Thunder,83.5
+2026-11-28T23:52:53.622024,NBA,Thunder vs. Bucks,Bucks,16.5
+2026-11-28T23:52:53.622033,NBA,Pacers vs. Bulls,Pacers,55.50000000000001
+2026-11-28T23:52:53.622035,NBA,Pacers vs. Bulls,Bulls,44.5
+2026-11-28T23:52:53.622039,NBA,Will Charlotte Hornets win the 2027 NBA Finals?,Yes,0.15
+2026-11-28T23:52:53.622041,NBA,Will Charlotte Hornets win the 2027 NBA Finals?,No,99.85000000000001
+2026-11-28T23:52:53.753593,NFL,Spread: Browns (-4.5),Browns,53.5
+2026-11-28T23:52:53.753611,NFL,Spread: Browns (-4.5),Raiders,46.5
+2026-11-28T23:52:53.753615,NFL,Spread: Browns (-3.5),Browns,56.49999999999999
+2026-11-28T23:52:53.753618,NFL,Spread: Browns (-3.5),Raiders,43.5
+2026-11-28T23:52:53.753621,NFL,Raiders vs. Browns,Raiders,30.5
+2026-11-28T23:52:53.753623,NFL,Raiders vs. Browns,Browns,69.5
+2026-11-28T23:52:53.753626,NFL,Giants vs. Colts,Giants,70.5
+2026-11-28T23:52:53.753628,NFL,Giants vs. Colts,Colts,29.5
+2026-11-28T23:52:53.753631,NFL,Falcons vs. Vikings,Falcons,25.5
+2026-11-28T23:52:53.753632,NFL,Falcons vs. Vikings,Vikings,74.5
+2026-11-28T23:52:53.890170,Premier League,Exact Score: Any Other Score?,Yes,20.5
+2026-11-28T23:52:53.890187,Premier League,Exact Score: Any Other Score?,No,79.5
+2026-11-28T23:52:53.890193,Premier League,Spread: Everton FC (-2.5),Everton FC,2.35
+2026-11-28T23:52:53.890195,Premier League,Spread: Everton FC (-2.5),Liverpool FC,97.65
+2026-11-28T23:52:53.890199,Premier League,Spread: Manchester City FC (-2.5),Manchester City FC,3.15
+2026-11-28T23:52:53.890201,Premier League,Spread: Manchester City FC (-2.5),Arsenal FC,96.85000000000001
+2026-11-28T23:52:53.890206,Premier League,Arsenal FC vs. Manchester City FC: O/U 2.5,Over,58.5
+2026-11-28T23:52:53.890208,Premier League,Arsenal FC vs. Manchester City FC: O/U 2.5,Under,41.5
+2026-11-28T23:52:53.890212,Premier League,Will Liverpool FC win on 2026-11-29?,Yes,55.50000000000001
+2026-11-28T23:52:53.890214,Premier League,Will Liverpool FC win on 2026-11-29?,No,44.5
+2026-11-28T23:52:54.020921,Champions League,Will Shakhtar Donetsk win the 2026-27 UEFA Champions League Championship?,Yes,0.15
+2026-11-28T23:52:54.020937,Champions League,Will Shakhtar Donetsk win the 2026-27 UEFA Champions League Championship?,No,99.85000000000001
+2026-11-28T23:52:54.020942,Champions League,Will Manchester City win the 2026-27 UEFA Champions League Championship?,Yes,3.95
+2026-11-28T23:52:54.020945,Champions League,Will Manchester City win the 2026-27 UEFA Champions League Championship?,No,96.05
+2026-11-28T23:52:54.020949,Champions League,Will Manchester United win the 2026-27 UEFA Champions League Championship?,Yes,1.05
+2026-11-28T23:52:54.020951,Champions League,Will Manchester United win the 2026-27 UEFA Champions League Championship?,No,98.95
+2026-11-28T23:52:54.020954,Champions League,Will Como win the 2026-27 UEFA Champions League Championship?,Yes,1.55
+2026-11-28T23:52:54.020956,Champions League,Will Como win the 2026-27 UEFA Champions League Championship?,No,98.45
+2026-11-28T23:52:54.020959,Champions League,Will Real Madrid win the 2026-27 UEFA Champions League Championship?,Yes,17.5
+2026-11-28T23:52:54.020961,Champions League,Will Real Madrid win the 2026-27 UEFA Champions League Championship?,No,82.5
+2026-11-28T23:52:54.565432,MLB,Will the Athletics win the 2027 World Series?,Yes,6.05
+2026-11-28T23:52:54.565451,MLB,Will the Athletics win the 2027 World Series?,No,93.95
+2026-11-28T23:52:54.565456,MLB,Will Colorado Rockies advance to the World Series in the 2027 MLB Playoffs?,Yes,50.5
+2026-11-28T23:52:54.565458,MLB,Will Colorado Rockies advance to the World Series in the 2027 MLB Playoffs?,No,49.5
+2026-11-28T23:52:54.565462,MLB,Will Arizona Diamondbacks advance to the World Series in the 2027 MLB Playoffs?,Yes,51.0
+2026-11-28T23:52:54.565464,MLB,Will Arizona Diamondbacks advance to the World Series in the 2027 MLB Playoffs?,No,49.0
+2026-11-28T23:52:54.565467,MLB,Will San Francisco Giants advance to the World Series in the 2027 MLB Playoffs?,Yes,51.0
+2026-11-28T23:52:54.565469,MLB,Will San Francisco Giants advance to the World Series in the 2027 MLB Playoffs?,No,49.0
+2026-11-28T23:52:54.565472,MLB,Will San Diego Padres advance to the World Series in the 2027 MLB Playoffs?,Yes,51.5
+2026-11-28T23:52:54.565474,MLB,Will San Diego Padres advance to the World Series in the 2027 MLB Playoffs?,No,48.5

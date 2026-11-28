@@ -54849,3 +54849,53 @@ fecha_hora,liga,pregunta,opcion,probabilidad
 2026-11-28T09:56:35.886115,MLB,Will Tarik Skubal's next team be Tampa Bay Rays?,No,99.95
 2026-11-28T09:56:35.886119,MLB,Will Tarik Skubal's next team be St. Louis Cardinals?,Yes,0.05
 2026-11-28T09:56:35.886121,MLB,Will Tarik Skubal's next team be St. Louis Cardinals?,No,99.95
+2026-11-28T18:03:27.945528,NBA,Will Charlotte Hornets win the 2027 NBA Finals?,Yes,0.15
+2026-11-28T18:03:27.945564,NBA,Will Charlotte Hornets win the 2027 NBA Finals?,No,99.85000000000001
+2026-11-28T18:03:27.945576,NBA,76ers vs. Rockets,76ers,18.5
+2026-11-28T18:03:27.945580,NBA,76ers vs. Rockets,Rockets,81.5
+2026-11-28T18:03:27.945587,NBA,Magic vs. Wizards,Magic,59.5
+2026-11-28T18:03:27.945592,NBA,Magic vs. Wizards,Wizards,40.5
+2026-11-28T18:03:27.945607,NBA,Thunder vs. Bucks,Thunder,82.5
+2026-11-28T18:03:27.945611,NBA,Thunder vs. Bucks,Bucks,17.5
+2026-11-28T18:03:27.945618,NBA,Devin Booker: Assists O/U 5.5,Yes,99.95
+2026-11-28T18:03:27.945621,NBA,Devin Booker: Assists O/U 5.5,No,0.05
+2026-11-28T18:03:28.076317,NFL,Spread: Browns (-4.5),Browns,50.5
+2026-11-28T18:03:28.076332,NFL,Spread: Browns (-4.5),Raiders,49.5
+2026-11-28T18:03:28.076341,NFL,Will Dallas Cowboys win the 2026 NFC East?,Yes,6.5
+2026-11-28T18:03:28.076344,NFL,Will Dallas Cowboys win the 2026 NFC East?,No,93.5
+2026-11-28T18:03:28.076351,NFL,Seahawks vs. 49ers,Seahawks,52.5
+2026-11-28T18:03:28.076354,NFL,Seahawks vs. 49ers,49ers,47.5
+2026-11-28T18:03:28.076361,NFL,Spread: 49ers (-2.5),49ers,42.5
+2026-11-28T18:03:28.076364,NFL,Spread: 49ers (-2.5),Seahawks,57.49999999999999
+2026-11-28T18:03:28.076371,NFL,Seahawks vs. 49ers: O/U 42.5,Over,48.5
+2026-11-28T18:03:28.076374,NFL,Seahawks vs. 49ers: O/U 42.5,Under,51.5
+2026-11-28T18:03:28.214868,Premier League,Will Aston Villa FC win on 2026-11-28?,Yes,66.5
+2026-11-28T18:03:28.214890,Premier League,Will Aston Villa FC win on 2026-11-28?,No,33.5
+2026-11-28T18:03:28.214905,Premier League,Exact Score: Any Other Score?,Yes,23.0
+2026-11-28T18:03:28.214912,Premier League,Exact Score: Any Other Score?,No,77.0
+2026-11-28T18:03:28.214924,Premier League,Will Ipswich Town FC vs. Aston Villa FC end in a draw?,Yes,21.5
+2026-11-28T18:03:28.214932,Premier League,Will Ipswich Town FC vs. Aston Villa FC end in a draw?,No,78.5
+2026-11-28T18:03:28.214945,Premier League,Will Ipswich Town FC win on 2026-11-28?,Yes,12.5
+2026-11-28T18:03:28.214951,Premier League,Will Ipswich Town FC win on 2026-11-28?,No,87.5
+2026-11-28T18:03:28.214964,Premier League,Ipswich Town FC vs. Aston Villa FC: O/U 9.5 Total Corners,Over,52.0
+2026-11-28T18:03:28.214970,Premier League,Ipswich Town FC vs. Aston Villa FC: O/U 9.5 Total Corners,Under,48.0
+2026-11-28T18:03:28.358304,Champions League,Will Shakhtar Donetsk win the 2026-27 UEFA Champions League Championship?,Yes,0.15
+2026-11-28T18:03:28.358322,Champions League,Will Shakhtar Donetsk win the 2026-27 UEFA Champions League Championship?,No,99.85000000000001
+2026-11-28T18:03:28.358331,Champions League,Will Manchester City win the 2026-27 UEFA Champions League Championship?,Yes,3.95
+2026-11-28T18:03:28.358336,Champions League,Will Manchester City win the 2026-27 UEFA Champions League Championship?,No,96.05
+2026-11-28T18:03:28.358343,Champions League,Will Manchester United win the 2026-27 UEFA Champions League Championship?,Yes,1.05
+2026-11-28T18:03:28.358346,Champions League,Will Manchester United win the 2026-27 UEFA Champions League Championship?,No,98.95
+2026-11-28T18:03:28.358352,Champions League,Will Como win the 2026-27 UEFA Champions League Championship?,Yes,1.55
+2026-11-28T18:03:28.358356,Champions League,Will Como win the 2026-27 UEFA Champions League Championship?,No,98.45
+2026-11-28T18:03:28.358362,Champions League,Will Inter Milan win the 2026-27 UEFA Champions League Championship?,Yes,1.95
+2026-11-28T18:03:28.358365,Champions League,Will Inter Milan win the 2026-27 UEFA Champions League Championship?,No,98.05
+2026-11-28T18:03:29.025299,MLB,Will Colorado Rockies advance to the World Series in the 2027 MLB Playoffs?,Yes,50.5
+2026-11-28T18:03:29.025316,MLB,Will Colorado Rockies advance to the World Series in the 2027 MLB Playoffs?,No,49.5
+2026-11-28T18:03:29.025325,MLB,Will Arizona Diamondbacks advance to the World Series in the 2027 MLB Playoffs?,Yes,51.0
+2026-11-28T18:03:29.025329,MLB,Will Arizona Diamondbacks advance to the World Series in the 2027 MLB Playoffs?,No,49.0
+2026-11-28T18:03:29.025336,MLB,Will San Francisco Giants advance to the World Series in the 2027 MLB Playoffs?,Yes,51.0
+2026-11-28T18:03:29.025339,MLB,Will San Francisco Giants advance to the World Series in the 2027 MLB Playoffs?,No,49.0
+2026-11-28T18:03:29.025345,MLB,Will San Diego Padres advance to the World Series in the 2027 MLB Playoffs?,Yes,51.5
+2026-11-28T18:03:29.025348,MLB,Will San Diego Padres advance to the World Series in the 2027 MLB Playoffs?,No,48.5
+2026-11-28T18:03:29.025354,MLB,Will Los Angeles Dodgers advance to the World Series in the 2027 MLB Playoffs?,Yes,56.99999999999999
+2026-11-28T18:03:29.025358,MLB,Will Los Angeles Dodgers advance to the World Series in the 2027 MLB Playoffs?,No,43.0

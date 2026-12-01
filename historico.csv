@@ -55199,3 +55199,53 @@ fecha_hora,liga,pregunta,opcion,probabilidad
 2026-11-30T15:59:00.626298,MLB,Will San Francisco Giants advance to the World Series in the 2027 MLB Playoffs?,No,49.0
 2026-11-30T15:59:00.626301,MLB,Will San Diego Padres advance to the World Series in the 2027 MLB Playoffs?,Yes,51.5
 2026-11-30T15:59:00.626303,MLB,Will San Diego Padres advance to the World Series in the 2027 MLB Playoffs?,No,48.5
+2026-12-01T06:40:08.397554,NBA,Derrick White: Rebounds O/U 1.5,Yes,97.75
+2026-12-01T06:40:08.397581,NBA,Derrick White: Rebounds O/U 1.5,No,2.25
+2026-12-01T06:40:08.397592,NBA,Will Memphis Grizzlies win the 2027 NBA Finals?,Yes,0.8500000000000001
+2026-12-01T06:40:08.397596,NBA,Will Memphis Grizzlies win the 2027 NBA Finals?,No,99.15
+2026-12-01T06:40:08.397604,NBA,Will Boston Celtics win the 2027 NBA Finals?,Yes,8.5
+2026-12-01T06:40:08.397609,NBA,Will Boston Celtics win the 2027 NBA Finals?,No,91.5
+2026-12-01T06:40:08.397622,NBA,Will Denver Nuggets win the 2027 NBA Finals?,Yes,2.55
+2026-12-01T06:40:08.397626,NBA,Will Denver Nuggets win the 2027 NBA Finals?,No,97.45
+2026-12-01T06:40:08.397633,NBA,Will Detroit Pistons win the 2027 NBA Finals?,Yes,3.75
+2026-12-01T06:40:08.397639,NBA,Will Detroit Pistons win the 2027 NBA Finals?,No,96.25
+2026-12-01T06:40:08.539425,NFL,Will the Tampa Bay Buccaneers win the 2027 NFL league championship?,Yes,0.2
+2026-12-01T06:40:08.539437,NFL,Will the Tampa Bay Buccaneers win the 2027 NFL league championship?,No,99.8
+2026-12-01T06:40:08.539449,NFL,Will the Minnesota Vikings win the 2027 NFL league championship?,Yes,4.45
+2026-12-01T06:40:08.539453,NFL,Will the Minnesota Vikings win the 2027 NFL league championship?,No,95.55
+2026-12-01T06:40:08.539459,NFL,Jaguars vs. Bears,Jaguars,37.5
+2026-12-01T06:40:08.539462,NFL,Jaguars vs. Bears,Bears,62.5
+2026-12-01T06:40:08.539468,NFL,Commanders vs. Titans,Commanders,70.5
+2026-12-01T06:40:08.539472,NFL,Commanders vs. Titans,Titans,29.5
+2026-12-01T06:40:08.539477,NFL,Will the Denver Broncos win the 2027 NFL league championship?,Yes,3.85
+2026-12-01T06:40:08.539480,NFL,Will the Denver Broncos win the 2027 NFL league championship?,No,96.15
+2026-12-01T06:40:08.682872,Premier League,Will Manchester United be relegated from the 2026-27 Premier League?,Yes,16.650000000000002
+2026-12-01T06:40:08.682887,Premier League,Will Manchester United be relegated from the 2026-27 Premier League?,No,83.35000000000001
+2026-12-01T06:40:08.682896,Premier League,Will Nottingham Forest FC win on 2026-12-02?,Yes,49.5
+2026-12-01T06:40:08.682900,Premier League,Will Nottingham Forest FC win on 2026-12-02?,No,50.5
+2026-12-01T06:40:08.682907,Premier League,Spread: Manchester United FC (-2.5),Manchester United FC,6.5
+2026-12-01T06:40:08.682910,Premier League,Spread: Manchester United FC (-2.5),Newcastle United FC,93.5
+2026-12-01T06:40:08.682917,Premier League,Spread: Coventry City FC (-1.5),Coventry City FC,19.5
+2026-12-01T06:40:08.682920,Premier League,Spread: Coventry City FC (-1.5),Ipswich Town FC,80.5
+2026-12-01T06:40:08.682927,Premier League,Will Coventry City FC vs. Ipswich Town FC end in a draw?,Yes,27.500000000000004
+2026-12-01T06:40:08.682931,Premier League,Will Coventry City FC vs. Ipswich Town FC end in a draw?,No,72.5
+2026-12-01T06:40:08.821590,Champions League,Will Manchester City win the 2026-27 UEFA Champions League Championship?,Yes,4.8500000000000005
+2026-12-01T06:40:08.821605,Champions League,Will Manchester City win the 2026-27 UEFA Champions League Championship?,No,95.15
+2026-12-01T06:40:08.821615,Champions League,Will Como win the 2026-27 UEFA Champions League Championship?,Yes,1.6500000000000001
+2026-12-01T06:40:08.821620,Champions League,Will Como win the 2026-27 UEFA Champions League Championship?,No,98.35000000000001
+2026-12-01T06:40:08.821627,Champions League,Will Shakhtar Donetsk win the 2026-27 UEFA Champions League Championship?,Yes,0.15
+2026-12-01T06:40:08.821630,Champions League,Will Shakhtar Donetsk win the 2026-27 UEFA Champions League Championship?,No,99.85000000000001
+2026-12-01T06:40:08.821638,Champions League,Will Kylian Mbappé score the most goals in the 2026-27 UEFA Champions League?,Yes,35.0
+2026-12-01T06:40:08.821645,Champions League,Will Kylian Mbappé score the most goals in the 2026-27 UEFA Champions League?,No,65.0
+2026-12-01T06:40:08.821651,Champions League,Will Arsenal win the 2026-27 UEFA Champions League Championship?,Yes,15.5
+2026-12-01T06:40:08.821655,Champions League,Will Arsenal win the 2026-27 UEFA Champions League Championship?,No,84.5
+2026-12-01T06:40:09.328454,MLB,Will Washington Nationals advance to the World Series in the 2027 MLB Playoffs?,Yes,4.0
+2026-12-01T06:40:09.328473,MLB,Will Washington Nationals advance to the World Series in the 2027 MLB Playoffs?,No,96.0
+2026-12-01T06:40:09.328487,MLB,Will Houston Astros advance to the World Series in the 2027 MLB Playoffs?,Yes,11.5
+2026-12-01T06:40:09.328494,MLB,Will Houston Astros advance to the World Series in the 2027 MLB Playoffs?,No,88.5
+2026-12-01T06:40:09.328506,MLB,Will Colorado Rockies advance to the World Series in the 2027 MLB Playoffs?,Yes,50.5
+2026-12-01T06:40:09.328512,MLB,Will Colorado Rockies advance to the World Series in the 2027 MLB Playoffs?,No,49.5
+2026-12-01T06:40:09.328522,MLB,Will Arizona Diamondbacks advance to the World Series in the 2027 MLB Playoffs?,Yes,51.0
+2026-12-01T06:40:09.328528,MLB,Will Arizona Diamondbacks advance to the World Series in the 2027 MLB Playoffs?,No,49.0
+2026-12-01T06:40:09.328538,MLB,Will San Francisco Giants advance to the World Series in the 2027 MLB Playoffs?,Yes,51.0
+2026-12-01T06:40:09.328544,MLB,Will San Francisco Giants advance to the World Series in the 2027 MLB Playoffs?,No,49.0

@@ -55299,3 +55299,53 @@ fecha_hora,liga,pregunta,opcion,probabilidad
 2026-12-02T04:07:07.357494,MLB,Will Colorado Rockies advance to the World Series in the 2027 MLB Playoffs?,No,49.5
 2026-12-02T04:07:07.357500,MLB,Will Arizona Diamondbacks advance to the World Series in the 2027 MLB Playoffs?,Yes,51.0
 2026-12-02T04:07:07.357503,MLB,Will Arizona Diamondbacks advance to the World Series in the 2027 MLB Playoffs?,No,49.0
+2026-12-03T04:08:30.645727,NBA,Kings vs. Suns,Kings,0.5499999999999999
+2026-12-03T04:08:30.645764,NBA,Kings vs. Suns,Suns,99.45
+2026-12-03T04:08:30.645773,NBA,Timberwolves vs. Clippers,Timberwolves,23.5
+2026-12-03T04:08:30.645776,NBA,Timberwolves vs. Clippers,Clippers,76.5
+2026-12-03T04:08:30.645781,NBA,Spread: Timberwolves (-5.5),Timberwolves,12.5
+2026-12-03T04:08:30.645786,NBA,Spread: Timberwolves (-5.5),Clippers,87.5
+2026-12-03T04:08:30.645796,NBA,Timberwolves vs. Clippers: O/U 220.5,Over,57.99999999999999
+2026-12-03T04:08:30.645799,NBA,Timberwolves vs. Clippers: O/U 220.5,Under,42.0
+2026-12-03T04:08:30.645805,NBA,Timberwolves vs. Clippers: O/U 218.5,Over,63.5
+2026-12-03T04:08:30.645807,NBA,Timberwolves vs. Clippers: O/U 218.5,Under,36.5
+2026-12-03T04:08:30.857014,NFL,Chiefs vs. Rams,Chiefs,53.5
+2026-12-03T04:08:30.857032,NFL,Chiefs vs. Rams,Rams,46.5
+2026-12-03T04:08:30.857038,NFL,Lions vs. Falcons: O/U 54.5,Over,51.5
+2026-12-03T04:08:30.857040,NFL,Lions vs. Falcons: O/U 54.5,Under,48.5
+2026-12-03T04:08:30.857045,NFL,Spread: Bears (-3.5),Bears,44.5
+2026-12-03T04:08:30.857047,NFL,Spread: Bears (-3.5),Jaguars,55.50000000000001
+2026-12-03T04:08:30.857052,NFL,Spread: Chiefs (-1.5),Chiefs,50.5
+2026-12-03T04:08:30.857055,NFL,Spread: Chiefs (-1.5),Rams,49.5
+2026-12-03T04:08:30.857059,NFL,Will the Kansas City Chiefs win the 2027 NFL league championship?,Yes,8.35
+2026-12-03T04:08:30.857062,NFL,Will the Kansas City Chiefs win the 2027 NFL league championship?,No,91.64999999999999
+2026-12-03T04:08:31.077335,Premier League,Will Manchester United be relegated from the 2026-27 Premier League?,Yes,17.8
+2026-12-03T04:08:31.077353,Premier League,Will Manchester United be relegated from the 2026-27 Premier League?,No,82.19999999999999
+2026-12-03T04:08:31.077361,Premier League,Tottenham Hotspur FC vs. Fulham FC: O/U 2.5,Over,50.5
+2026-12-03T04:08:31.077364,Premier League,Tottenham Hotspur FC vs. Fulham FC: O/U 2.5,Under,49.5
+2026-12-03T04:08:31.077369,Premier League,Will Tottenham Hotspur FC win on 2026-12-03?,Yes,54.50000000000001
+2026-12-03T04:08:31.077372,Premier League,Will Tottenham Hotspur FC win on 2026-12-03?,No,45.5
+2026-12-03T04:08:31.077377,Premier League,Will Aston Villa FC win on 2026-12-05?,Yes,57.49999999999999
+2026-12-03T04:08:31.077380,Premier League,Will Aston Villa FC win on 2026-12-05?,No,42.5
+2026-12-03T04:08:31.077385,Premier League,Will Leeds United FC win on 2026-12-05?,Yes,67.5
+2026-12-03T04:08:31.077387,Premier League,Will Leeds United FC win on 2026-12-05?,No,32.5
+2026-12-03T04:08:31.288569,Champions League,Will Lille win the 2026-27 UEFA Champions League Championship?,Yes,0.05
+2026-12-03T04:08:31.288586,Champions League,Will Lille win the 2026-27 UEFA Champions League Championship?,No,99.95
+2026-12-03T04:08:31.288593,Champions League,Will Roma win the 2026-27 UEFA Champions League Championship?,Yes,1.0
+2026-12-03T04:08:31.288596,Champions League,Will Roma win the 2026-27 UEFA Champions League Championship?,No,99.0
+2026-12-03T04:08:31.288601,Champions League,Will Bayern Munich win the 2026-27 UEFA Champions League Championship?,Yes,10.5
+2026-12-03T04:08:31.288604,Champions League,Will Bayern Munich win the 2026-27 UEFA Champions League Championship?,No,89.5
+2026-12-03T04:08:31.288609,Champions League,Will Shakhtar Donetsk win the 2026-27 UEFA Champions League Championship?,Yes,0.15
+2026-12-03T04:08:31.288612,Champions League,Will Shakhtar Donetsk win the 2026-27 UEFA Champions League Championship?,No,99.85000000000001
+2026-12-03T04:08:31.288617,Champions League,Will Fenerbahçe win the 2026-27 UEFA Champions League Championship?,Yes,0.1
+2026-12-03T04:08:31.288624,Champions League,Will Fenerbahçe win the 2026-27 UEFA Champions League Championship?,No,99.9
+2026-12-03T04:08:31.938726,MLB,Will the Los Angeles Dodgers win the 2027 World Series?,Yes,18.5
+2026-12-03T04:08:31.938744,MLB,Will the Los Angeles Dodgers win the 2027 World Series?,No,81.5
+2026-12-03T04:08:31.938750,MLB,Will the San Diego Padres win the 2027 World Series?,Yes,10.5
+2026-12-03T04:08:31.938753,MLB,Will the San Diego Padres win the 2027 World Series?,No,89.5
+2026-12-03T04:08:31.938758,MLB,Will Colorado Rockies advance to the World Series in the 2027 MLB Playoffs?,Yes,50.5
+2026-12-03T04:08:31.938760,MLB,Will Colorado Rockies advance to the World Series in the 2027 MLB Playoffs?,No,49.5
+2026-12-03T04:08:31.938765,MLB,Will Arizona Diamondbacks advance to the World Series in the 2027 MLB Playoffs?,Yes,51.0
+2026-12-03T04:08:31.938768,MLB,Will Arizona Diamondbacks advance to the World Series in the 2027 MLB Playoffs?,No,49.0
+2026-12-03T04:08:31.938772,MLB,Will San Francisco Giants advance to the World Series in the 2027 MLB Playoffs?,Yes,51.0
+2026-12-03T04:08:31.938774,MLB,Will San Francisco Giants advance to the World Series in the 2027 MLB Playoffs?,No,49.0

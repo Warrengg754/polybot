@@ -55349,3 +55349,53 @@ fecha_hora,liga,pregunta,opcion,probabilidad
 2026-12-03T04:08:31.938768,MLB,Will Arizona Diamondbacks advance to the World Series in the 2027 MLB Playoffs?,No,49.0
 2026-12-03T04:08:31.938772,MLB,Will San Francisco Giants advance to the World Series in the 2027 MLB Playoffs?,Yes,51.0
 2026-12-03T04:08:31.938774,MLB,Will San Francisco Giants advance to the World Series in the 2027 MLB Playoffs?,No,49.0
+2026-12-04T05:28:08.464317,NBA,Jazz vs. Trail Blazers,Jazz,0.44999999999999996
+2026-12-04T05:28:08.464358,NBA,Jazz vs. Trail Blazers,Trail Blazers,99.55000000000001
+2026-12-04T05:28:08.464372,NBA,Spread: Trail Blazers (-10.5),Trail Blazers,3.0
+2026-12-04T05:28:08.464375,NBA,Spread: Trail Blazers (-10.5),Jazz,97.0
+2026-12-04T05:28:08.464382,NBA,Jazz vs. Trail Blazers: O/U 228.5,Over,69.5
+2026-12-04T05:28:08.464388,NBA,Jazz vs. Trail Blazers: O/U 228.5,Under,30.5
+2026-12-04T05:28:08.464418,NBA,Jazz vs. Trail Blazers: O/U 226.5,Over,88.0
+2026-12-04T05:28:08.464421,NBA,Jazz vs. Trail Blazers: O/U 226.5,Under,12.0
+2026-12-04T05:28:08.464428,NBA,Jazz vs. Trail Blazers: O/U 225.5,Over,73.0
+2026-12-04T05:28:08.464430,NBA,Jazz vs. Trail Blazers: O/U 225.5,Under,27.0
+2026-12-04T05:28:08.678731,NFL,Will Kansas City Chiefs win the 2027 NFL AFC Championship?,Yes,17.5
+2026-12-04T05:28:08.678751,NFL,Will Kansas City Chiefs win the 2027 NFL AFC Championship?,No,82.5
+2026-12-04T05:28:08.678759,NFL,Spread: Vikings (-7.5),Vikings,46.5
+2026-12-04T05:28:08.678762,NFL,Spread: Vikings (-7.5),Panthers,53.5
+2026-12-04T05:28:08.678769,NFL,Bengals vs. Browns: O/U 42.5,Over,49.5
+2026-12-04T05:28:08.678772,NFL,Bengals vs. Browns: O/U 42.5,Under,50.5
+2026-12-04T05:28:08.678778,NFL,Will the Seattle Seahawks win the 2027 NFL league championship?,Yes,2.4
+2026-12-04T05:28:08.678782,NFL,Will the Seattle Seahawks win the 2027 NFL league championship?,No,97.6
+2026-12-04T05:28:08.678788,NFL,Spread: Bengals (-7.5),Bengals,48.5
+2026-12-04T05:28:08.678791,NFL,Spread: Bengals (-7.5),Browns,51.5
+2026-12-04T05:28:08.893324,Premier League,Will Arsenal FC win on 2026-12-06?,Yes,50.5
+2026-12-04T05:28:08.893345,Premier League,Will Arsenal FC win on 2026-12-06?,No,49.5
+2026-12-04T05:28:08.893354,Premier League,Will Manchester United be relegated from the 2026-27 Premier League?,Yes,20.45
+2026-12-04T05:28:08.893358,Premier League,Will Manchester United be relegated from the 2026-27 Premier League?,No,79.55
+2026-12-04T05:28:08.893364,Premier League,Will Coventry City FC win on 2026-12-05?,Yes,16.5
+2026-12-04T05:28:08.893368,Premier League,Will Coventry City FC win on 2026-12-05?,No,83.5
+2026-12-04T05:28:08.893374,Premier League,Spread: Liverpool FC (-3.5),Liverpool FC,4.65
+2026-12-04T05:28:08.893377,Premier League,Spread: Liverpool FC (-3.5),Chelsea FC,95.35
+2026-12-04T05:28:08.893383,Premier League,Will Manchester United FC win on 2026-12-05?,Yes,62.5
+2026-12-04T05:28:08.893386,Premier League,Will Manchester United FC win on 2026-12-05?,No,37.5
+2026-12-04T05:28:09.111968,Champions League,Will Real Madrid win the 2026-27 UEFA Champions League Championship?,Yes,16.5
+2026-12-04T05:28:09.111988,Champions League,Will Real Madrid win the 2026-27 UEFA Champions League Championship?,No,83.5
+2026-12-04T05:28:09.111996,Champions League,Will Manchester City win the 2026-27 UEFA Champions League Championship?,Yes,4.8500000000000005
+2026-12-04T05:28:09.112001,Champions League,Will Manchester City win the 2026-27 UEFA Champions League Championship?,No,95.15
+2026-12-04T05:28:09.112008,Champions League,Will Aston Villa win the 2026-27 UEFA Champions League Championship?,Yes,0.95
+2026-12-04T05:28:09.112011,Champions League,Will Aston Villa win the 2026-27 UEFA Champions League Championship?,No,99.05000000000001
+2026-12-04T05:28:09.112018,Champions League,Will Como win the 2026-27 UEFA Champions League Championship?,Yes,1.6
+2026-12-04T05:28:09.112022,Champions League,Will Como win the 2026-27 UEFA Champions League Championship?,No,98.4
+2026-12-04T05:28:09.112027,Champions League,Will Arsenal win the 2026-27 UEFA Champions League Championship?,Yes,15.5
+2026-12-04T05:28:09.112031,Champions League,Will Arsenal win the 2026-27 UEFA Champions League Championship?,No,84.5
+2026-12-04T05:28:09.410630,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",Yes,49.5
+2026-12-04T05:28:09.410650,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",No,50.0
+2026-12-04T05:28:09.410658,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",Yes,50.0
+2026-12-04T05:28:09.410662,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",No,50.0
+2026-12-04T05:28:09.410668,MLB,"Will the 2027 MLB regular season begin by July 12, 2027?",Yes,50.0
+2026-12-04T05:28:09.410671,MLB,"Will the 2027 MLB regular season begin by July 12, 2027?",No,50.0
+2026-12-04T05:28:09.410676,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",Yes,50.0
+2026-12-04T05:28:09.410679,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",No,50.0
+2026-12-04T05:28:09.410685,MLB,"Will the 2027 MLB regular season begin by May 31, 2027?",Yes,49.5
+2026-12-04T05:28:09.410688,MLB,"Will the 2027 MLB regular season begin by May 31, 2027?",No,50.0

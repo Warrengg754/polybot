@@ -55699,3 +55699,53 @@ fecha_hora,liga,pregunta,opcion,probabilidad
 2026-12-06T02:36:04.193479,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",No,50.0
 2026-12-06T02:36:04.193487,MLB,"Will the 2027 MLB regular season begin by May 31, 2027?",Yes,49.5
 2026-12-06T02:36:04.193490,MLB,"Will the 2027 MLB regular season begin by May 31, 2027?",No,50.0
+2026-12-06T11:32:46.562176,NBA,Will Milwaukee Bucks win the 2027 NBA Finals?,Yes,0.05
+2026-12-06T11:32:46.562210,NBA,Will Milwaukee Bucks win the 2027 NBA Finals?,No,99.95
+2026-12-06T11:32:46.562217,NBA,Wizards vs. Knicks,Wizards,20.5
+2026-12-06T11:32:46.562220,NBA,Wizards vs. Knicks,Knicks,79.5
+2026-12-06T11:32:46.562224,NBA,Lakers vs. Thunder,Lakers,53.5
+2026-12-06T11:32:46.562228,NBA,Lakers vs. Thunder,Thunder,46.5
+2026-12-06T11:32:46.562238,NBA,Bucks vs. Jazz,Bucks,43.5
+2026-12-06T11:32:46.562240,NBA,Bucks vs. Jazz,Jazz,56.49999999999999
+2026-12-06T11:32:46.562245,NBA,Suns vs. Rockets: O/U 219.5,Over,53.5
+2026-12-06T11:32:46.562247,NBA,Suns vs. Rockets: O/U 219.5,Under,46.5
+2026-12-06T11:32:46.750277,NFL,Spread: Bears (-2.5),Bears,56.49999999999999
+2026-12-06T11:32:46.750298,NFL,Spread: Bears (-2.5),Jaguars,43.5
+2026-12-06T11:32:46.750304,NFL,Spread: Buccaneers (-5.5),Buccaneers,51.5
+2026-12-06T11:32:46.750306,NFL,Spread: Buccaneers (-5.5),Chargers,48.5
+2026-12-06T11:32:46.750310,NFL,Spread: Eagles (-3.5),Eagles,51.5
+2026-12-06T11:32:46.750312,NFL,Spread: Eagles (-3.5),Cardinals,48.5
+2026-12-06T11:32:46.750316,NFL,Spread: 49ers (-6.5),49ers,56.00000000000001
+2026-12-06T11:32:46.750319,NFL,Spread: 49ers (-6.5),Giants,44.0
+2026-12-06T11:32:46.750323,NFL,Bills vs. Patriots,Bills,79.5
+2026-12-06T11:32:46.750325,NFL,Bills vs. Patriots,Patriots,20.5
+2026-12-06T11:32:46.937917,Premier League,Spread: Tottenham Hotspur FC (-2.5),Tottenham Hotspur FC,2.25
+2026-12-06T11:32:46.937938,Premier League,Spread: Tottenham Hotspur FC (-2.5),Arsenal FC,97.75
+2026-12-06T11:32:46.937944,Premier League,Will Manchester United be relegated from the 2026-27 Premier League?,Yes,13.100000000000001
+2026-12-06T11:32:46.937949,Premier League,Will Manchester United be relegated from the 2026-27 Premier League?,No,86.9
+2026-12-06T11:32:46.937953,Premier League,Will Arsenal FC win on 2026-12-06?,Yes,49.5
+2026-12-06T11:32:46.937957,Premier League,Will Arsenal FC win on 2026-12-06?,No,50.5
+2026-12-06T11:32:46.937961,Premier League,Spread: Tottenham Hotspur FC (-1.5),Tottenham Hotspur FC,7.5
+2026-12-06T11:32:46.937963,Premier League,Spread: Tottenham Hotspur FC (-1.5),Arsenal FC,92.5
+2026-12-06T11:32:46.937968,Premier League,Newcastle United FC vs. Sunderland AFC: O/U 2.5,Over,46.5
+2026-12-06T11:32:46.937970,Premier League,Newcastle United FC vs. Sunderland AFC: O/U 2.5,Under,53.5
+2026-12-06T11:32:47.130787,Champions League,Will Paris Saint-Germain win the 2026-27 UEFA Champions League Championship?,Yes,16.5
+2026-12-06T11:32:47.130809,Champions League,Will Paris Saint-Germain win the 2026-27 UEFA Champions League Championship?,No,83.5
+2026-12-06T11:32:47.130815,Champions League,Will Aston Villa win the 2026-27 UEFA Champions League Championship?,Yes,0.75
+2026-12-06T11:32:47.130818,Champions League,Will Aston Villa win the 2026-27 UEFA Champions League Championship?,No,99.25
+2026-12-06T11:32:47.130823,Champions League,Will Manchester United win the 2026-27 UEFA Champions League Championship?,Yes,1.05
+2026-12-06T11:32:47.130825,Champions League,Will Manchester United win the 2026-27 UEFA Champions League Championship?,No,98.95
+2026-12-06T11:32:47.130830,Champions League,Will Liverpool win the 2026-27 UEFA Champions League Championship?,Yes,4.45
+2026-12-06T11:32:47.130832,Champions League,Will Liverpool win the 2026-27 UEFA Champions League Championship?,No,95.55
+2026-12-06T11:32:47.130836,Champions League,Will Manchester City win the 2026-27 UEFA Champions League Championship?,Yes,4.8500000000000005
+2026-12-06T11:32:47.130840,Champions League,Will Manchester City win the 2026-27 UEFA Champions League Championship?,No,95.15
+2026-12-06T11:32:47.612434,MLB,Will the Los Angeles Dodgers win the 2027 World Series?,Yes,18.5
+2026-12-06T11:32:47.612457,MLB,Will the Los Angeles Dodgers win the 2027 World Series?,No,81.5
+2026-12-06T11:32:47.612462,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",Yes,49.5
+2026-12-06T11:32:47.612465,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",No,50.0
+2026-12-06T11:32:47.612471,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",Yes,50.0
+2026-12-06T11:32:47.612473,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",No,50.0
+2026-12-06T11:32:47.612477,MLB,"Will the 2027 MLB regular season begin by July 12, 2027?",Yes,50.0
+2026-12-06T11:32:47.612479,MLB,"Will the 2027 MLB regular season begin by July 12, 2027?",No,50.0
+2026-12-06T11:32:47.612482,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",Yes,50.0
+2026-12-06T11:32:47.612484,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",No,50.0

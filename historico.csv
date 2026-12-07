@@ -55799,3 +55799,53 @@ fecha_hora,liga,pregunta,opcion,probabilidad
 2026-12-06T20:02:59.559951,MLB,"Will the 2027 MLB regular season begin by July 12, 2027?",No,50.0
 2026-12-06T20:02:59.559955,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",Yes,50.0
 2026-12-06T20:02:59.559956,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",No,50.0
+2026-12-07T01:59:09.098713,NBA,Clippers vs. Timberwolves,Clippers,32.5
+2026-12-07T01:59:09.098736,NBA,Clippers vs. Timberwolves,Timberwolves,67.5
+2026-12-07T01:59:09.098742,NBA,Lakers vs. Thunder,Lakers,51.5
+2026-12-07T01:59:09.098744,NBA,Lakers vs. Thunder,Thunder,48.5
+2026-12-07T01:59:09.098747,NBA,Spread: Timberwolves (-5.5),Timberwolves,37.0
+2026-12-07T01:59:09.098751,NBA,Spread: Timberwolves (-5.5),Clippers,63.0
+2026-12-07T01:59:09.098759,NBA,Clippers vs. Timberwolves: O/U 219.5,Over,24.5
+2026-12-07T01:59:09.098761,NBA,Clippers vs. Timberwolves: O/U 219.5,Under,75.5
+2026-12-07T01:59:09.098764,NBA,Clippers vs. Timberwolves: O/U 217.5,Over,33.5
+2026-12-07T01:59:09.098766,NBA,Clippers vs. Timberwolves: O/U 217.5,Under,68.0
+2026-12-07T01:59:09.246286,NFL,Texans vs. Steelers: O/U 36.5,Over,20.5
+2026-12-07T01:59:09.246295,NFL,Texans vs. Steelers: O/U 36.5,Under,79.5
+2026-12-07T01:59:09.246300,NFL,Texans vs. Steelers,Texans,55.50000000000001
+2026-12-07T01:59:09.246302,NFL,Texans vs. Steelers,Steelers,44.5
+2026-12-07T01:59:09.246306,NFL,Spread: Texans (-2.5),Texans,49.5
+2026-12-07T01:59:09.246307,NFL,Spread: Texans (-2.5),Steelers,50.5
+2026-12-07T01:59:09.246311,NFL,Texans vs. Steelers: O/U 38.5,Over,15.0
+2026-12-07T01:59:09.246313,NFL,Texans vs. Steelers: O/U 38.5,Under,85.0
+2026-12-07T01:59:09.246316,NFL,Spread: Texans (-1.5),Texans,52.5
+2026-12-07T01:59:09.246317,NFL,Spread: Texans (-1.5),Steelers,47.5
+2026-12-07T01:59:09.416328,Premier League,Will AFC Bournemouth win on 2026-12-13?,Yes,14.499999999999998
+2026-12-07T01:59:09.416337,Premier League,Will AFC Bournemouth win on 2026-12-13?,No,85.5
+2026-12-07T01:59:09.416342,Premier League,Will Newcastle United FC win on 2026-12-12?,Yes,47.0
+2026-12-07T01:59:09.416344,Premier League,Will Newcastle United FC win on 2026-12-12?,No,53.0
+2026-12-07T01:59:09.416348,Premier League,Will Manchester United be relegated from the 2026-27 Premier League?,Yes,11.0
+2026-12-07T01:59:09.416350,Premier League,Will Manchester United be relegated from the 2026-27 Premier League?,No,89.0
+2026-12-07T01:59:09.416353,Premier League,Will Sunderland be relegated from the 2026-27 Premier League?,Yes,29.5
+2026-12-07T01:59:09.416355,Premier League,Will Sunderland be relegated from the 2026-27 Premier League?,No,70.5
+2026-12-07T01:59:09.416359,Premier League,Will Manchester City be relegated from the 2026-27 Premier League?,Yes,51.849999999999994
+2026-12-07T01:59:09.416361,Premier League,Will Manchester City be relegated from the 2026-27 Premier League?,No,48.15
+2026-12-07T01:59:09.578076,Champions League,Will Roma win the 2026-27 UEFA Champions League Championship?,Yes,0.8
+2026-12-07T01:59:09.578085,Champions League,Will Roma win the 2026-27 UEFA Champions League Championship?,No,99.2
+2026-12-07T01:59:09.578090,Champions League,Will Aston Villa win the 2026-27 UEFA Champions League Championship?,Yes,0.75
+2026-12-07T01:59:09.578093,Champions League,Will Aston Villa win the 2026-27 UEFA Champions League Championship?,No,99.25
+2026-12-07T01:59:09.578097,Champions League,Will Manchester United win the 2026-27 UEFA Champions League Championship?,Yes,1.05
+2026-12-07T01:59:09.578099,Champions League,Will Manchester United win the 2026-27 UEFA Champions League Championship?,No,98.95
+2026-12-07T01:59:09.578102,Champions League,Will Manchester City win the 2026-27 UEFA Champions League Championship?,Yes,4.8500000000000005
+2026-12-07T01:59:09.578105,Champions League,Will Manchester City win the 2026-27 UEFA Champions League Championship?,No,95.15
+2026-12-07T01:59:09.578108,Champions League,Will Barcelona win the 2026-27 UEFA Champions League Championship?,Yes,19.5
+2026-12-07T01:59:09.578110,Champions League,Will Barcelona win the 2026-27 UEFA Champions League Championship?,No,80.5
+2026-12-07T01:59:10.000004,MLB,Will the Los Angeles Dodgers win the 2027 World Series?,Yes,18.0
+2026-12-07T01:59:10.000013,MLB,Will the Los Angeles Dodgers win the 2027 World Series?,No,82.0
+2026-12-07T01:59:10.000017,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",Yes,49.5
+2026-12-07T01:59:10.000020,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",No,50.0
+2026-12-07T01:59:10.000024,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",Yes,50.0
+2026-12-07T01:59:10.000025,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",No,50.0
+2026-12-07T01:59:10.000029,MLB,"Will the 2027 MLB regular season begin by July 12, 2027?",Yes,50.0
+2026-12-07T01:59:10.000030,MLB,"Will the 2027 MLB regular season begin by July 12, 2027?",No,50.0
+2026-12-07T01:59:10.000033,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",Yes,50.0
+2026-12-07T01:59:10.000034,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",No,50.0

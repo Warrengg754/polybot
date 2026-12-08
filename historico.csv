@@ -55899,3 +55899,53 @@ fecha_hora,liga,pregunta,opcion,probabilidad
 2026-12-07T11:20:49.286410,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",No,50.0
 2026-12-07T11:20:49.286416,MLB,"Will the 2027 MLB regular season begin by May 31, 2027?",Yes,49.5
 2026-12-07T11:20:49.286419,MLB,"Will the 2027 MLB regular season begin by May 31, 2027?",No,50.0
+2026-12-08T00:41:18.913673,NBA,Heat vs. Pacers,Heat,48.5
+2026-12-08T00:41:18.913707,NBA,Heat vs. Pacers,Pacers,51.5
+2026-12-08T00:41:18.913715,NBA,Warriors vs. Pelicans,Warriors,56.49999999999999
+2026-12-08T00:41:18.913718,NBA,Warriors vs. Pelicans,Pelicans,43.5
+2026-12-08T00:41:18.913724,NBA,Spread: Warriors (-3.5),Warriors,45.5
+2026-12-08T00:41:18.913728,NBA,Spread: Warriors (-3.5),Pelicans,54.50000000000001
+2026-12-08T00:41:18.913739,NBA,Hornets vs. Raptors: O/U 207.5,Over,50.0
+2026-12-08T00:41:18.913741,NBA,Hornets vs. Raptors: O/U 207.5,Under,50.0
+2026-12-08T00:41:18.913747,NBA,Hornets vs. Raptors: O/U 204.5,Over,56.00000000000001
+2026-12-08T00:41:18.913749,NBA,Hornets vs. Raptors: O/U 204.5,Under,44.0
+2026-12-08T00:41:19.109343,NFL,Cowboys vs. Seahawks,Cowboys,30.5
+2026-12-08T00:41:19.109361,NFL,Cowboys vs. Seahawks,Seahawks,69.5
+2026-12-08T00:41:19.109367,NFL,Spread: Seahawks (-6.5),Seahawks,48.5
+2026-12-08T00:41:19.109370,NFL,Spread: Seahawks (-6.5),Cowboys,51.5
+2026-12-08T00:41:19.109375,NFL,Cowboys vs. Seahawks: O/U 50.5,Over,51.5
+2026-12-08T00:41:19.109377,NFL,Cowboys vs. Seahawks: O/U 50.5,Under,48.5
+2026-12-08T00:41:19.109382,NFL,Spread: Seahawks (-7.5),Seahawks,41.5
+2026-12-08T00:41:19.109384,NFL,Spread: Seahawks (-7.5),Cowboys,58.5
+2026-12-08T00:41:19.109388,NFL,Spread: Seahawks (-5.5),Seahawks,52.5
+2026-12-08T00:41:19.109390,NFL,Spread: Seahawks (-5.5),Cowboys,47.5
+2026-12-08T00:41:19.319507,Premier League,Will AFC Bournemouth win on 2026-12-13?,Yes,15.5
+2026-12-08T00:41:19.319524,Premier League,Will AFC Bournemouth win on 2026-12-13?,No,84.5
+2026-12-08T00:41:19.319531,Premier League,Will Crystal Palace be relegated from the 2026-27 Premier League?,Yes,56.49999999999999
+2026-12-08T00:41:19.319534,Premier League,Will Crystal Palace be relegated from the 2026-27 Premier League?,No,43.5
+2026-12-08T00:41:19.319540,Premier League,Sunderland AFC vs. Nottingham Forest FC: Nottingham Forest FC O/U 5.5,Over,47.4
+2026-12-08T00:41:19.319542,Premier League,Sunderland AFC vs. Nottingham Forest FC: Nottingham Forest FC O/U 5.5,Under,52.6
+2026-12-08T00:41:19.319547,Premier League,Sunderland AFC vs. Nottingham Forest FC: Sunderland AFC O/U 4.5,Over,48.5
+2026-12-08T00:41:19.319550,Premier League,Sunderland AFC vs. Nottingham Forest FC: Sunderland AFC O/U 4.5,Under,51.5
+2026-12-08T00:41:19.319555,Premier League,Sunderland AFC vs. Nottingham Forest FC: Sunderland AFC O/U 5.5,Over,48.5
+2026-12-08T00:41:19.319559,Premier League,Sunderland AFC vs. Nottingham Forest FC: Sunderland AFC O/U 5.5,Under,51.5
+2026-12-08T00:41:19.510914,Champions League,Will Bayern Munich win the 2026-27 UEFA Champions League Championship?,Yes,10.5
+2026-12-08T00:41:19.510932,Champions League,Will Bayern Munich win the 2026-27 UEFA Champions League Championship?,No,89.5
+2026-12-08T00:41:19.510940,Champions League,Will Shakhtar Donetsk win the 2026-27 UEFA Champions League Championship?,Yes,0.15
+2026-12-08T00:41:19.510943,Champions League,Will Shakhtar Donetsk win the 2026-27 UEFA Champions League Championship?,No,99.85000000000001
+2026-12-08T00:41:19.510949,Champions League,Will Inter Milan win the 2026-27 UEFA Champions League Championship?,Yes,1.7999999999999998
+2026-12-08T00:41:19.510953,Champions League,Will Inter Milan win the 2026-27 UEFA Champions League Championship?,No,98.2
+2026-12-08T00:41:19.510959,Champions League,Will Fenerbahçe win the 2026-27 UEFA Champions League Championship?,Yes,0.15
+2026-12-08T00:41:19.510966,Champions League,Will Fenerbahçe win the 2026-27 UEFA Champions League Championship?,No,99.85000000000001
+2026-12-08T00:41:19.510971,Champions League,Will Real Madrid win the 2026-27 UEFA Champions League Championship?,Yes,16.5
+2026-12-08T00:41:19.510974,Champions League,Will Real Madrid win the 2026-27 UEFA Champions League Championship?,No,83.5
+2026-12-08T00:41:20.009329,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",Yes,50.0
+2026-12-08T00:41:20.009348,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",No,50.0
+2026-12-08T00:41:20.009354,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",Yes,50.0
+2026-12-08T00:41:20.009356,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",No,50.0
+2026-12-08T00:41:20.009361,MLB,"Will the 2027 MLB regular season begin by July 12, 2027?",Yes,50.0
+2026-12-08T00:41:20.009363,MLB,"Will the 2027 MLB regular season begin by July 12, 2027?",No,50.0
+2026-12-08T00:41:20.009367,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",Yes,50.0
+2026-12-08T00:41:20.009369,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",No,50.0
+2026-12-08T00:41:20.009373,MLB,"Will the 2027 MLB regular season begin by May 31, 2027?",Yes,50.0
+2026-12-08T00:41:20.009376,MLB,"Will the 2027 MLB regular season begin by May 31, 2027?",No,50.0

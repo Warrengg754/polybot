@@ -56049,3 +56049,53 @@ fecha_hora,liga,pregunta,opcion,probabilidad
 2026-12-08T23:17:16.576551,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",No,50.0
 2026-12-08T23:17:16.576555,MLB,"Will the 2027 MLB regular season begin by May 31, 2027?",Yes,50.0
 2026-12-08T23:17:16.576557,MLB,"Will the 2027 MLB regular season begin by May 31, 2027?",No,50.0
+2026-12-09T07:49:48.204772,NBA,Will San Antonio Spurs win the 2027 NBA Finals?,Yes,26.5
+2026-12-09T07:49:48.204811,NBA,Will San Antonio Spurs win the 2027 NBA Finals?,No,73.5
+2026-12-09T07:49:48.204820,NBA,Will Memphis Grizzlies win the 2027 NBA Finals?,Yes,0.75
+2026-12-09T07:49:48.204823,NBA,Will Memphis Grizzlies win the 2027 NBA Finals?,No,99.25
+2026-12-09T07:49:48.204829,NBA,Will Charlotte Hornets win the 2027 NBA Finals?,Yes,0.15
+2026-12-09T07:49:48.204833,NBA,Will Charlotte Hornets win the 2027 NBA Finals?,No,99.85000000000001
+2026-12-09T07:49:48.204844,NBA,Will Golden State Warriors win the 2027 NBA Finals?,Yes,1.6500000000000001
+2026-12-09T07:49:48.204847,NBA,Will Golden State Warriors win the 2027 NBA Finals?,No,98.35000000000001
+2026-12-09T07:49:48.204853,NBA,Will Toronto Raptors win the 2027 NBA Finals?,Yes,3.15
+2026-12-09T07:49:48.204856,NBA,Will Toronto Raptors win the 2027 NBA Finals?,No,96.85000000000001
+2026-12-09T07:49:48.404585,NFL,Steelers vs. Jaguars: O/U 40.5,Over,44.5
+2026-12-09T07:49:48.404608,NFL,Steelers vs. Jaguars: O/U 40.5,Under,55.50000000000001
+2026-12-09T07:49:48.404619,NFL,Vikings vs. Patriots,Vikings,69.5
+2026-12-09T07:49:48.404624,NFL,Vikings vs. Patriots,Patriots,30.5
+2026-12-09T07:49:48.404632,NFL,Will the Detroit Lions win the 2027 NFL league championship?,Yes,3.85
+2026-12-09T07:49:48.404636,NFL,Will the Detroit Lions win the 2027 NFL league championship?,No,96.15
+2026-12-09T07:49:48.404645,NFL,Will Jordan Love win the 2026 NFL MVP?,Yes,0.5499999999999999
+2026-12-09T07:49:48.404650,NFL,Will Jordan Love win the 2026 NFL MVP?,No,99.45
+2026-12-09T07:49:48.404658,NFL,1H Spread: Chargers (-10.5),Chargers,45.0
+2026-12-09T07:49:48.404662,NFL,1H Spread: Chargers (-10.5),49ers,55.00000000000001
+2026-12-09T07:49:48.613863,Premier League,Exact Score: Arsenal FC 4 - 1 AFC Bournemouth?,Yes,2.5
+2026-12-09T07:49:48.613882,Premier League,Exact Score: Arsenal FC 4 - 1 AFC Bournemouth?,No,97.5
+2026-12-09T07:49:48.613888,Premier League,Will Manchester City be relegated from the 2026-27 Premier League?,Yes,49.6
+2026-12-09T07:49:48.613891,Premier League,Will Manchester City be relegated from the 2026-27 Premier League?,No,50.4
+2026-12-09T07:49:48.613896,Premier League,Will Hull City be relegated from the 2026-27 Premier League?,Yes,21.5
+2026-12-09T07:49:48.613899,Premier League,Will Hull City be relegated from the 2026-27 Premier League?,No,78.5
+2026-12-09T07:49:48.613904,Premier League,Exact Score: Manchester City FC 5 - 1 Chelsea FC?,Yes,8.0
+2026-12-09T07:49:48.613906,Premier League,Exact Score: Manchester City FC 5 - 1 Chelsea FC?,No,92.0
+2026-12-09T07:49:48.613911,Premier League,Sunderland AFC vs. Nottingham Forest FC: O/U 2.5,Over,37.5
+2026-12-09T07:49:48.613913,Premier League,Sunderland AFC vs. Nottingham Forest FC: O/U 2.5,Under,62.5
+2026-12-09T07:49:48.813729,Champions League,Will Bayern Munich win the 2026-27 UEFA Champions League Championship?,Yes,8.5
+2026-12-09T07:49:48.813748,Champions League,Will Bayern Munich win the 2026-27 UEFA Champions League Championship?,No,91.5
+2026-12-09T07:49:48.813754,Champions League,Will Aston Villa win the 2026-27 UEFA Champions League Championship?,Yes,0.95
+2026-12-09T07:49:48.813758,Champions League,Will Aston Villa win the 2026-27 UEFA Champions League Championship?,No,99.05000000000001
+2026-12-09T07:49:48.813764,Champions League,Will Barcelona win the 2026-27 UEFA Champions League Championship?,Yes,20.5
+2026-12-09T07:49:48.813767,Champions League,Will Barcelona win the 2026-27 UEFA Champions League Championship?,No,79.5
+2026-12-09T07:49:48.813772,Champions League,Will Roma win the 2026-27 UEFA Champions League Championship?,Yes,0.7000000000000001
+2026-12-09T07:49:48.813775,Champions League,Will Roma win the 2026-27 UEFA Champions League Championship?,No,99.3
+2026-12-09T07:49:48.813780,Champions League,Will Manchester United win the 2026-27 UEFA Champions League Championship?,Yes,1.15
+2026-12-09T07:49:48.813782,Champions League,Will Manchester United win the 2026-27 UEFA Champions League Championship?,No,98.85000000000001
+2026-12-09T07:49:49.331954,MLB,Will the Athletics win the 2027 World Series?,Yes,10.45
+2026-12-09T07:49:49.331972,MLB,Will the Athletics win the 2027 World Series?,No,89.55
+2026-12-09T07:49:49.331978,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",Yes,50.0
+2026-12-09T07:49:49.331982,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",No,50.0
+2026-12-09T07:49:49.331986,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",Yes,50.0
+2026-12-09T07:49:49.331989,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",No,50.0
+2026-12-09T07:49:49.331993,MLB,"Will the 2027 MLB regular season begin by July 12, 2027?",Yes,50.0
+2026-12-09T07:49:49.331995,MLB,"Will the 2027 MLB regular season begin by July 12, 2027?",No,50.0
+2026-12-09T07:49:49.331999,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",Yes,50.0
+2026-12-09T07:49:49.332001,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",No,50.0

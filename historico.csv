@@ -56849,3 +56849,53 @@ fecha_hora,liga,pregunta,opcion,probabilidad
 2026-12-17T15:58:12.822136,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",No,50.0
 2026-12-17T15:58:12.822142,MLB,"Will the 2027 MLB regular season begin by May 31, 2027?",Yes,50.0
 2026-12-17T15:58:12.822145,MLB,"Will the 2027 MLB regular season begin by May 31, 2027?",No,50.0
+2026-12-17T20:27:58.843102,NBA,Trail Blazers vs. Pacers,Trail Blazers,54.50000000000001
+2026-12-17T20:27:58.843144,NBA,Trail Blazers vs. Pacers,Pacers,45.5
+2026-12-17T20:27:58.843150,NBA,Mavericks vs. 76ers,Mavericks,25.5
+2026-12-17T20:27:58.843153,NBA,Mavericks vs. 76ers,76ers,74.5
+2026-12-17T20:27:58.843157,NBA,1H Spread: 76ers (-4.5),76ers,48.5
+2026-12-17T20:27:58.843160,NBA,1H Spread: 76ers (-4.5),Mavericks,51.5
+2026-12-17T20:27:58.843169,NBA,Hawks vs. Nuggets,Hawks,38.5
+2026-12-17T20:27:58.843171,NBA,Hawks vs. Nuggets,Nuggets,61.5
+2026-12-17T20:27:58.843175,NBA,Spread: Trail Blazers (-2.5),Trail Blazers,47.5
+2026-12-17T20:27:58.843177,NBA,Spread: Trail Blazers (-2.5),Pacers,52.5
+2026-12-17T20:27:58.999903,NFL,49ers vs. Chargers: O/U 50.5,Over,52.5
+2026-12-17T20:27:58.999924,NFL,49ers vs. Chargers: O/U 50.5,Under,47.5
+2026-12-17T20:27:58.999929,NFL,49ers vs. Chargers,49ers,81.5
+2026-12-17T20:27:58.999931,NFL,49ers vs. Chargers,Chargers,18.5
+2026-12-17T20:27:58.999935,NFL,Spread: Bills (-2.5),Bills,55.50000000000001
+2026-12-17T20:27:58.999938,NFL,Spread: Bills (-2.5),Bears,44.5
+2026-12-17T20:27:58.999942,NFL,Spread: 49ers (-10.5),49ers,46.5
+2026-12-17T20:27:58.999944,NFL,Spread: 49ers (-10.5),Chargers,53.5
+2026-12-17T20:27:58.999948,NFL,Will the New York Giants win the 2027 NFL league championship?,Yes,0.95
+2026-12-17T20:27:58.999950,NFL,Will the New York Giants win the 2027 NFL league championship?,No,99.05000000000001
+2026-12-17T20:27:59.187213,Premier League,Exact Score: Any Other Score?,Yes,15.0
+2026-12-17T20:27:59.187235,Premier League,Exact Score: Any Other Score?,No,85.0
+2026-12-17T20:27:59.187242,Premier League,Will Manchester United FC win on 2026-12-20?,Yes,12.5
+2026-12-17T20:27:59.187245,Premier League,Will Manchester United FC win on 2026-12-20?,No,87.5
+2026-12-17T20:27:59.187250,Premier League,Will Manchester United be relegated from the 2026-27 Premier League?,Yes,17.1
+2026-12-17T20:27:59.187252,Premier League,Will Manchester United be relegated from the 2026-27 Premier League?,No,82.89999999999999
+2026-12-17T20:27:59.187257,Premier League,Will Manchester City be relegated from the 2026-27 Premier League?,Yes,46.5
+2026-12-17T20:27:59.187260,Premier League,Will Manchester City be relegated from the 2026-27 Premier League?,No,53.5
+2026-12-17T20:27:59.187264,Premier League,Will Hull City be relegated from the 2026-27 Premier League?,Yes,9.0
+2026-12-17T20:27:59.187267,Premier League,Will Hull City be relegated from the 2026-27 Premier League?,No,91.0
+2026-12-17T20:27:59.363702,Champions League,Will Liverpool win the 2026-27 UEFA Champions League Championship?,Yes,3.95
+2026-12-17T20:27:59.363723,Champions League,Will Liverpool win the 2026-27 UEFA Champions League Championship?,No,96.05
+2026-12-17T20:27:59.363729,Champions League,Will Atlético Madrid win the 2026-27 UEFA Champions League Championship?,Yes,1.6
+2026-12-17T20:27:59.363737,Champions League,Will Atlético Madrid win the 2026-27 UEFA Champions League Championship?,No,98.4
+2026-12-17T20:27:59.363742,Champions League,Will Real Madrid win the 2026-27 UEFA Champions League Championship?,Yes,19.5
+2026-12-17T20:27:59.363746,Champions League,Will Real Madrid win the 2026-27 UEFA Champions League Championship?,No,80.5
+2026-12-17T20:27:59.363751,Champions League,Will Manchester City win the 2026-27 UEFA Champions League Championship?,Yes,5.55
+2026-12-17T20:27:59.363754,Champions League,Will Manchester City win the 2026-27 UEFA Champions League Championship?,No,94.45
+2026-12-17T20:27:59.363758,Champions League,Will Paris Saint-Germain win the 2026-27 UEFA Champions League Championship?,Yes,14.499999999999998
+2026-12-17T20:27:59.363762,Champions League,Will Paris Saint-Germain win the 2026-27 UEFA Champions League Championship?,No,85.5
+2026-12-17T20:27:59.915402,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",Yes,50.0
+2026-12-17T20:27:59.915423,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",No,50.0
+2026-12-17T20:27:59.915427,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",Yes,50.0
+2026-12-17T20:27:59.915429,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",No,50.0
+2026-12-17T20:27:59.915433,MLB,"Will the 2027 MLB regular season begin by July 12, 2027?",Yes,50.0
+2026-12-17T20:27:59.915435,MLB,"Will the 2027 MLB regular season begin by July 12, 2027?",No,50.0
+2026-12-17T20:27:59.915438,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",Yes,50.0
+2026-12-17T20:27:59.915440,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",No,50.0
+2026-12-17T20:27:59.915444,MLB,"Will the 2027 MLB regular season begin by May 31, 2027?",Yes,50.0
+2026-12-17T20:27:59.915446,MLB,"Will the 2027 MLB regular season begin by May 31, 2027?",No,50.0

@@ -56699,3 +56699,53 @@ fecha_hora,liga,pregunta,opcion,probabilidad
 2026-12-16T22:16:28.261213,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",No,50.0
 2026-12-16T22:16:28.261219,MLB,"Will the 2027 MLB regular season begin by May 31, 2027?",Yes,50.0
 2026-12-16T22:16:28.261222,MLB,"Will the 2027 MLB regular season begin by May 31, 2027?",No,50.0
+2026-12-17T02:41:30.774818,NBA,Spurs vs. Raptors,Spurs,99.3
+2026-12-17T02:41:30.774843,NBA,Spurs vs. Raptors,Raptors,0.7000000000000001
+2026-12-17T02:41:30.774850,NBA,Heat vs. Grizzlies,Heat,48.5
+2026-12-17T02:41:30.774854,NBA,Heat vs. Grizzlies,Grizzlies,51.5
+2026-12-17T02:41:30.774858,NBA,Lakers vs. Timberwolves,Lakers,52.5
+2026-12-17T02:41:30.774884,NBA,Lakers vs. Timberwolves,Timberwolves,47.5
+2026-12-17T02:41:30.774895,NBA,Warriors vs. Pacers,Warriors,0.05
+2026-12-17T02:41:30.774898,NBA,Warriors vs. Pacers,Pacers,99.95
+2026-12-17T02:41:30.774903,NBA,Kings vs. Thunder,Kings,3.6999999999999997
+2026-12-17T02:41:30.774905,NBA,Kings vs. Thunder,Thunder,96.3
+2026-12-17T02:41:30.902003,NFL,49ers vs. Chargers,49ers,84.5
+2026-12-17T02:41:30.902021,NFL,49ers vs. Chargers,Chargers,15.5
+2026-12-17T02:41:30.902026,NFL,49ers vs. Chargers: O/U 50.5,Over,52.5
+2026-12-17T02:41:30.902028,NFL,49ers vs. Chargers: O/U 50.5,Under,47.5
+2026-12-17T02:41:30.902032,NFL,Will the New York Giants win the 2027 NFL league championship?,Yes,1.0
+2026-12-17T02:41:30.902035,NFL,Will the New York Giants win the 2027 NFL league championship?,No,99.0
+2026-12-17T02:41:30.902040,NFL,Spread: 49ers (-10.5),49ers,50.5
+2026-12-17T02:41:30.902042,NFL,Spread: 49ers (-10.5),Chargers,49.5
+2026-12-17T02:41:30.902046,NFL,Spread: Broncos (-6.5),Broncos,53.5
+2026-12-17T02:41:30.902048,NFL,Spread: Broncos (-6.5),Raiders,46.5
+2026-12-17T02:41:31.029289,Premier League,Will Manchester United FC win on 2026-12-20?,Yes,12.5
+2026-12-17T02:41:31.029306,Premier League,Will Manchester United FC win on 2026-12-20?,No,87.5
+2026-12-17T02:41:31.029311,Premier League,Exact Score: Any Other Score?,Yes,19.0
+2026-12-17T02:41:31.029314,Premier League,Exact Score: Any Other Score?,No,81.0
+2026-12-17T02:41:31.029318,Premier League,Spread: Manchester City FC (-1.5),Manchester City FC,57.49999999999999
+2026-12-17T02:41:31.029321,Premier League,Spread: Manchester City FC (-1.5),Hull City AFC,42.5
+2026-12-17T02:41:31.029325,Premier League,Liverpool FC vs. Tottenham Hotspur FC: O/U 2.5,Over,58.5
+2026-12-17T02:41:31.029328,Premier League,Liverpool FC vs. Tottenham Hotspur FC: O/U 2.5,Under,41.5
+2026-12-17T02:41:31.029332,Premier League,Will Manchester City be relegated from the 2026-27 Premier League?,Yes,53.75
+2026-12-17T02:41:31.029335,Premier League,Will Manchester City be relegated from the 2026-27 Premier League?,No,46.25
+2026-12-17T02:41:31.149046,Champions League,Will Paris Saint-Germain win the 2026-27 UEFA Champions League Championship?,Yes,14.499999999999998
+2026-12-17T02:41:31.149062,Champions League,Will Paris Saint-Germain win the 2026-27 UEFA Champions League Championship?,No,85.5
+2026-12-17T02:41:31.149068,Champions League,Will Real Madrid win the 2026-27 UEFA Champions League Championship?,Yes,19.5
+2026-12-17T02:41:31.149071,Champions League,Will Real Madrid win the 2026-27 UEFA Champions League Championship?,No,80.5
+2026-12-17T02:41:31.149075,Champions League,Will Inter Milan win the 2026-27 UEFA Champions League Championship?,Yes,1.35
+2026-12-17T02:41:31.149078,Champions League,Will Inter Milan win the 2026-27 UEFA Champions League Championship?,No,98.65
+2026-12-17T02:41:31.149082,Champions League,Will Barcelona win the 2026-27 UEFA Champions League Championship?,Yes,22.5
+2026-12-17T02:41:31.149085,Champions League,Will Barcelona win the 2026-27 UEFA Champions League Championship?,No,77.5
+2026-12-17T02:41:31.149089,Champions League,Will Real Betis win the 2026-27 UEFA Champions League Championship?,Yes,0.8
+2026-12-17T02:41:31.149091,Champions League,Will Real Betis win the 2026-27 UEFA Champions League Championship?,No,99.2
+2026-12-17T02:41:31.627437,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",Yes,50.0
+2026-12-17T02:41:31.627460,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",No,50.0
+2026-12-17T02:41:31.627465,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",Yes,50.0
+2026-12-17T02:41:31.627467,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",No,50.0
+2026-12-17T02:41:31.627471,MLB,"Will the 2027 MLB regular season begin by July 12, 2027?",Yes,50.0
+2026-12-17T02:41:31.627473,MLB,"Will the 2027 MLB regular season begin by July 12, 2027?",No,50.0
+2026-12-17T02:41:31.627477,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",Yes,50.0
+2026-12-17T02:41:31.627479,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",No,50.0
+2026-12-17T02:41:31.627483,MLB,"Will the 2027 MLB regular season begin by May 31, 2027?",Yes,50.0
+2026-12-17T02:41:31.627485,MLB,"Will the 2027 MLB regular season begin by May 31, 2027?",No,50.0

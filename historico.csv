@@ -57049,3 +57049,53 @@ fecha_hora,liga,pregunta,opcion,probabilidad
 2026-12-18T10:58:58.594876,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",No,50.0
 2026-12-18T10:58:58.594879,MLB,"Will the 2027 MLB regular season begin by May 31, 2027?",Yes,50.0
 2026-12-18T10:58:58.594881,MLB,"Will the 2027 MLB regular season begin by May 31, 2027?",No,50.0
+2026-12-18T16:42:08.123945,NBA,Knicks vs. Wizards: O/U 219.5,Over,49.0
+2026-12-18T16:42:08.123977,NBA,Knicks vs. Wizards: O/U 219.5,Under,51.0
+2026-12-18T16:42:08.123992,NBA,Rockets vs. Grizzlies,Rockets,65.5
+2026-12-18T16:42:08.123998,NBA,Rockets vs. Grizzlies,Grizzlies,34.5
+2026-12-18T16:42:08.124005,NBA,Thunder vs. Hornets: O/U 208.5,Over,57.49999999999999
+2026-12-18T16:42:08.124010,NBA,Thunder vs. Hornets: O/U 208.5,Under,42.5
+2026-12-18T16:42:08.124021,NBA,Jazz vs. Celtics,Jazz,16.5
+2026-12-18T16:42:08.124023,NBA,Jazz vs. Celtics,Celtics,83.5
+2026-12-18T16:42:08.124028,NBA,Bulls vs. Spurs,Bulls,17.5
+2026-12-18T16:42:08.124030,NBA,Bulls vs. Spurs,Spurs,82.5
+2026-12-18T16:42:08.256766,NFL,Will the San Francisco 49ers win the 2027 NFL league championship?,Yes,29.75
+2026-12-18T16:42:08.256784,NFL,Will the San Francisco 49ers win the 2027 NFL league championship?,No,70.25
+2026-12-18T16:42:08.256791,NFL,Seahawks vs. Eagles,Seahawks,83.5
+2026-12-18T16:42:08.256793,NFL,Seahawks vs. Eagles,Eagles,16.5
+2026-12-18T16:42:08.256798,NFL,Will the Jacksonville Jaguars win the 2027 NFL league championship?,Yes,7.049999999999999
+2026-12-18T16:42:08.256801,NFL,Will the Jacksonville Jaguars win the 2027 NFL league championship?,No,92.95
+2026-12-18T16:42:08.256807,NFL,Will the Seattle Seahawks win the 2027 NFL league championship?,Yes,6.15
+2026-12-18T16:42:08.256809,NFL,Will the Seattle Seahawks win the 2027 NFL league championship?,No,93.85
+2026-12-18T16:42:08.256814,NFL,Ravens vs. Steelers,Ravens,43.5
+2026-12-18T16:42:08.256816,NFL,Ravens vs. Steelers,Steelers,56.49999999999999
+2026-12-18T16:42:08.392800,Premier League,Will Manchester City FC win on 2026-12-19?,Yes,78.5
+2026-12-18T16:42:08.392817,Premier League,Will Manchester City FC win on 2026-12-19?,No,21.5
+2026-12-18T16:42:08.392826,Premier League,Leeds United FC vs. Fulham FC: O/U 4.5,Over,11.5
+2026-12-18T16:42:08.392829,Premier League,Leeds United FC vs. Fulham FC: O/U 4.5,Under,88.5
+2026-12-18T16:42:08.392834,Premier League,Will Leeds United FC win on 2026-12-19?,Yes,53.5
+2026-12-18T16:42:08.392836,Premier League,Will Leeds United FC win on 2026-12-19?,No,46.5
+2026-12-18T16:42:08.392840,Premier League,Will Liverpool FC win on 2026-12-19?,Yes,51.5
+2026-12-18T16:42:08.392843,Premier League,Will Liverpool FC win on 2026-12-19?,No,48.5
+2026-12-18T16:42:08.392847,Premier League,Will Brentford FC win on 2026-12-19?,Yes,48.5
+2026-12-18T16:42:08.392849,Premier League,Will Brentford FC win on 2026-12-19?,No,51.5
+2026-12-18T16:42:08.524735,Champions League,Will Arsenal win the 2026-27 UEFA Champions League Championship?,Yes,11.5
+2026-12-18T16:42:08.524754,Champions League,Will Arsenal win the 2026-27 UEFA Champions League Championship?,No,88.5
+2026-12-18T16:42:08.524760,Champions League,Will Manchester City win the 2026-27 UEFA Champions League Championship?,Yes,5.800000000000001
+2026-12-18T16:42:08.524765,Champions League,Will Manchester City win the 2026-27 UEFA Champions League Championship?,No,94.19999999999999
+2026-12-18T16:42:08.524770,Champions League,Will Manchester United win the 2026-27 UEFA Champions League Championship?,Yes,0.8500000000000001
+2026-12-18T16:42:08.524774,Champions League,Will Manchester United win the 2026-27 UEFA Champions League Championship?,No,99.15
+2026-12-18T16:42:08.524779,Champions League,Will Inter Milan win the 2026-27 UEFA Champions League Championship?,Yes,1.4000000000000001
+2026-12-18T16:42:08.524782,Champions League,Will Inter Milan win the 2026-27 UEFA Champions League Championship?,No,98.6
+2026-12-18T16:42:08.524787,Champions League,Will Atlético Madrid win the 2026-27 UEFA Champions League Championship?,Yes,1.6500000000000001
+2026-12-18T16:42:08.524794,Champions League,Will Atlético Madrid win the 2026-27 UEFA Champions League Championship?,No,98.35000000000001
+2026-12-18T16:42:09.124675,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",Yes,50.0
+2026-12-18T16:42:09.124694,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",No,50.0
+2026-12-18T16:42:09.124700,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",Yes,50.0
+2026-12-18T16:42:09.124703,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",No,50.0
+2026-12-18T16:42:09.124707,MLB,"Will the 2027 MLB regular season begin by July 12, 2027?",Yes,50.0
+2026-12-18T16:42:09.124709,MLB,"Will the 2027 MLB regular season begin by July 12, 2027?",No,50.0
+2026-12-18T16:42:09.124714,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",Yes,50.0
+2026-12-18T16:42:09.124716,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",No,50.0
+2026-12-18T16:42:09.124720,MLB,"Will the 2027 MLB regular season begin by May 31, 2027?",Yes,50.0
+2026-12-18T16:42:09.124722,MLB,"Will the 2027 MLB regular season begin by May 31, 2027?",No,50.0

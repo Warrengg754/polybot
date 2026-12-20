@@ -57599,3 +57599,53 @@ fecha_hora,liga,pregunta,opcion,probabilidad
 2026-12-20T15:07:23.811705,MLB,"Will the 2027 MLB regular season begin by July 12, 2027?",No,50.0
 2026-12-20T15:07:23.811708,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",Yes,50.0
 2026-12-20T15:07:23.811710,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",No,50.0
+2026-12-20T19:28:42.400210,NBA,Wizards vs. Nets,Wizards,48.5
+2026-12-20T19:28:42.400268,NBA,Wizards vs. Nets,Nets,51.5
+2026-12-20T19:28:42.400281,NBA,Will Utah Jazz win the 2027 NBA Finals?,Yes,0.2
+2026-12-20T19:28:42.400286,NBA,Will Utah Jazz win the 2027 NBA Finals?,No,99.8
+2026-12-20T19:28:42.400295,NBA,Rockets vs. Raptors: O/U 224.5,Over,45.5
+2026-12-20T19:28:42.400301,NBA,Rockets vs. Raptors: O/U 224.5,Under,54.50000000000001
+2026-12-20T19:28:42.400316,NBA,Warriors vs. Bucks,Warriors,58.5
+2026-12-20T19:28:42.400319,NBA,Warriors vs. Bucks,Bucks,41.5
+2026-12-20T19:28:42.400326,NBA,Rockets vs. Raptors,Rockets,75.5
+2026-12-20T19:28:42.400329,NBA,Rockets vs. Raptors,Raptors,24.5
+2026-12-20T19:28:42.530667,NFL,Dolphins vs. Packers: O/U 44.5,Over,41.5
+2026-12-20T19:28:42.530685,NFL,Dolphins vs. Packers: O/U 44.5,Under,58.5
+2026-12-20T19:28:42.530691,NFL,Bengals vs. Panthers,Bengals,28.499999999999996
+2026-12-20T19:28:42.530694,NFL,Bengals vs. Panthers,Panthers,71.5
+2026-12-20T19:28:42.530699,NFL,Falcons vs. Commanders,Falcons,10.5
+2026-12-20T19:28:42.530701,NFL,Falcons vs. Commanders,Commanders,89.5
+2026-12-20T19:28:42.530706,NFL,Ravens vs. Steelers,Ravens,33.5
+2026-12-20T19:28:42.530708,NFL,Ravens vs. Steelers,Steelers,66.5
+2026-12-20T19:28:42.530713,NFL,Dolphins vs. Packers,Dolphins,7.5
+2026-12-20T19:28:42.530715,NFL,Dolphins vs. Packers,Packers,92.5
+2026-12-20T19:28:42.667204,Premier League,Exact Score: Any Other Score?,Yes,9.5
+2026-12-20T19:28:42.667222,Premier League,Exact Score: Any Other Score?,No,90.5
+2026-12-20T19:28:42.667228,Premier League,Exact Score: Any Other Score?,Yes,9.5
+2026-12-20T19:28:42.667230,Premier League,Exact Score: Any Other Score?,No,90.5
+2026-12-20T19:28:42.667235,Premier League,Exact Score: Tottenham Hotspur FC 0 - 4 AFC Bournemouth?,Yes,2.0
+2026-12-20T19:28:42.667238,Premier League,Exact Score: Tottenham Hotspur FC 0 - 4 AFC Bournemouth?,No,98.0
+2026-12-20T19:28:42.667243,Premier League,Exact Score: Ipswich Town FC 5 - 0 Brentford FC?,Yes,8.0
+2026-12-20T19:28:42.667245,Premier League,Exact Score: Ipswich Town FC 5 - 0 Brentford FC?,No,92.0
+2026-12-20T19:28:42.667250,Premier League,Will Manchester United be relegated from the 2026-27 Premier League?,Yes,19.35
+2026-12-20T19:28:42.667253,Premier League,Will Manchester United be relegated from the 2026-27 Premier League?,No,80.65
+2026-12-20T19:28:42.802041,Champions League,Will Porto win the 2026-27 UEFA Champions League Championship?,Yes,0.65
+2026-12-20T19:28:42.802058,Champions League,Will Porto win the 2026-27 UEFA Champions League Championship?,No,99.35000000000001
+2026-12-20T19:28:42.802066,Champions League,Will Sporting CP win the 2026-27 UEFA Champions League Championship?,Yes,0.35000000000000003
+2026-12-20T19:28:42.802070,Champions League,Will Sporting CP win the 2026-27 UEFA Champions League Championship?,No,99.65
+2026-12-20T19:28:42.802075,Champions League,Will Manchester United win the 2026-27 UEFA Champions League Championship?,Yes,0.8
+2026-12-20T19:28:42.802078,Champions League,Will Manchester United win the 2026-27 UEFA Champions League Championship?,No,99.2
+2026-12-20T19:28:42.802083,Champions League,Will Borussia Dortmund win the 2026-27 UEFA Champions League Championship?,Yes,1.0
+2026-12-20T19:28:42.802085,Champions League,Will Borussia Dortmund win the 2026-27 UEFA Champions League Championship?,No,99.0
+2026-12-20T19:28:42.802090,Champions League,Will Aston Villa win the 2026-27 UEFA Champions League Championship?,Yes,1.05
+2026-12-20T19:28:42.802093,Champions League,Will Aston Villa win the 2026-27 UEFA Champions League Championship?,No,98.95
+2026-12-20T19:28:43.204082,MLB,Will at least one game be played in the 2027 MLB regular season?,Yes,83.0
+2026-12-20T19:28:43.204100,MLB,Will at least one game be played in the 2027 MLB regular season?,No,17.0
+2026-12-20T19:28:43.204106,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",Yes,50.0
+2026-12-20T19:28:43.204109,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",No,50.0
+2026-12-20T19:28:43.204114,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",Yes,50.0
+2026-12-20T19:28:43.204116,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",No,50.0
+2026-12-20T19:28:43.204121,MLB,"Will the 2027 MLB regular season begin by July 12, 2027?",Yes,50.0
+2026-12-20T19:28:43.204123,MLB,"Will the 2027 MLB regular season begin by July 12, 2027?",No,50.0
+2026-12-20T19:28:43.204127,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",Yes,50.0
+2026-12-20T19:28:43.204130,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",No,50.0

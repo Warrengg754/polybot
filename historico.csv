@@ -57849,3 +57849,53 @@ fecha_hora,liga,pregunta,opcion,probabilidad
 2026-12-21T18:43:15.846434,MLB,"Will the 2027 MLB regular season begin by July 12, 2027?",No,50.0
 2026-12-21T18:43:15.846439,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",Yes,50.0
 2026-12-21T18:43:15.846442,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",No,50.0
+2026-12-22T01:13:56.178093,NBA,Knicks vs. Cavaliers,Knicks,29.5
+2026-12-22T01:13:56.178129,NBA,Knicks vs. Cavaliers,Cavaliers,70.5
+2026-12-22T01:13:56.178137,NBA,Spread: Spurs (-11.5),Spurs,54.0
+2026-12-22T01:13:56.178141,NBA,Spread: Spurs (-11.5),Bucks,46.0
+2026-12-22T01:13:56.178146,NBA,76ers vs. Hornets,76ers,39.5
+2026-12-22T01:13:56.178152,NBA,76ers vs. Hornets,Hornets,60.5
+2026-12-22T01:13:56.178164,NBA,Bucks vs. Spurs,Bucks,15.5
+2026-12-22T01:13:56.178168,NBA,Bucks vs. Spurs,Spurs,84.5
+2026-12-22T01:13:56.178174,NBA,Kings vs. Magic: O/U 218.5,Over,76.5
+2026-12-22T01:13:56.178177,NBA,Kings vs. Magic: O/U 218.5,Under,23.5
+2026-12-22T01:13:56.361259,NFL,Spread: Chiefs (-10.5),Chiefs,53.5
+2026-12-22T01:13:56.361278,NFL,Spread: Chiefs (-10.5),Patriots,46.5
+2026-12-22T01:13:56.361285,NFL,Spread: Chiefs (-9.5),Chiefs,57.49999999999999
+2026-12-22T01:13:56.361290,NFL,Spread: Chiefs (-9.5),Patriots,42.5
+2026-12-22T01:13:56.361296,NFL,Patriots vs. Chiefs,Patriots,15.5
+2026-12-22T01:13:56.361299,NFL,Patriots vs. Chiefs,Chiefs,84.5
+2026-12-22T01:13:56.361305,NFL,Patriots vs. Chiefs: O/U 36.5,Over,51.5
+2026-12-22T01:13:56.361308,NFL,Patriots vs. Chiefs: O/U 36.5,Under,48.5
+2026-12-22T01:13:56.361314,NFL,1H Spread: Chiefs (-6.5),Chiefs,54.50000000000001
+2026-12-22T01:13:56.361317,NFL,1H Spread: Chiefs (-6.5),Patriots,45.5
+2026-12-22T01:13:56.561879,Premier League,Will Manchester United be relegated from the 2026-27 Premier League?,Yes,15.0
+2026-12-22T01:13:56.561900,Premier League,Will Manchester United be relegated from the 2026-27 Premier League?,No,85.0
+2026-12-22T01:13:56.561908,Premier League,Will Manchester United FC win on 2026-12-27?,Yes,45.5
+2026-12-22T01:13:56.561912,Premier League,Will Manchester United FC win on 2026-12-27?,No,54.50000000000001
+2026-12-22T01:13:56.561944,Premier League,Exact Score: Everton FC 3 - 4 Sunderland AFC?,Yes,0.3
+2026-12-22T01:13:56.561948,Premier League,Exact Score: Everton FC 3 - 4 Sunderland AFC?,No,99.7
+2026-12-22T01:13:56.561954,Premier League,Exact Score: Fulham FC 5 - 1 Brighton & Hove Albion FC?,Yes,5.2
+2026-12-22T01:13:56.561957,Premier League,Exact Score: Fulham FC 5 - 1 Brighton & Hove Albion FC?,No,94.8
+2026-12-22T01:13:56.561963,Premier League,Exact Score: Ipswich Town FC 5 - 1 Brentford FC?,Yes,3.3000000000000003
+2026-12-22T01:13:56.561967,Premier League,Exact Score: Ipswich Town FC 5 - 1 Brentford FC?,No,96.7
+2026-12-22T01:13:56.787539,Champions League,Will Porto win the 2026-27 UEFA Champions League Championship?,Yes,0.5499999999999999
+2026-12-22T01:13:56.787560,Champions League,Will Porto win the 2026-27 UEFA Champions League Championship?,No,99.45
+2026-12-22T01:13:56.787569,Champions League,Will Aston Villa win the 2026-27 UEFA Champions League Championship?,Yes,1.05
+2026-12-22T01:13:56.787573,Champions League,Will Aston Villa win the 2026-27 UEFA Champions League Championship?,No,98.95
+2026-12-22T01:13:56.787579,Champions League,Will Como win the 2026-27 UEFA Champions League Championship?,Yes,1.7500000000000002
+2026-12-22T01:13:56.787584,Champions League,Will Como win the 2026-27 UEFA Champions League Championship?,No,98.25
+2026-12-22T01:13:56.787590,Champions League,Will Galatasaray win the 2026-27 UEFA Champions League Championship?,Yes,0.25
+2026-12-22T01:13:56.787594,Champions League,Will Galatasaray win the 2026-27 UEFA Champions League Championship?,No,99.75
+2026-12-22T01:13:56.787600,Champions League,Will Liverpool win the 2026-27 UEFA Champions League Championship?,Yes,3.95
+2026-12-22T01:13:56.787603,Champions League,Will Liverpool win the 2026-27 UEFA Champions League Championship?,No,96.05
+2026-12-22T01:13:57.292686,MLB,Will New York Yankees advance to the World Series in the 2027 MLB Playoffs?,Yes,26.0
+2026-12-22T01:13:57.292708,MLB,Will New York Yankees advance to the World Series in the 2027 MLB Playoffs?,No,74.0
+2026-12-22T01:13:57.292715,MLB,Will more than 600 games be played in the 2027 MLB regular season?,Yes,75.0
+2026-12-22T01:13:57.292718,MLB,Will more than 600 games be played in the 2027 MLB regular season?,No,25.0
+2026-12-22T01:13:57.292724,MLB,Will Los Angeles Dodgers advance to the World Series in the 2027 MLB Playoffs?,Yes,52.5
+2026-12-22T01:13:57.292729,MLB,Will Los Angeles Dodgers advance to the World Series in the 2027 MLB Playoffs?,No,47.5
+2026-12-22T01:13:57.292735,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",Yes,50.0
+2026-12-22T01:13:57.292739,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",No,50.0
+2026-12-22T01:13:57.292744,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",Yes,50.0
+2026-12-22T01:13:57.292747,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",No,50.0

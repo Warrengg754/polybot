@@ -58799,3 +58799,53 @@ fecha_hora,liga,pregunta,opcion,probabilidad
 2026-12-26T15:07:15.226413,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",No,50.0
 2026-12-26T15:07:15.226419,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",Yes,40.0
 2026-12-26T15:07:15.226422,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",No,60.0
+2026-12-26T19:35:30.575323,NBA,Trail Blazers vs. Wizards,Trail Blazers,40.5
+2026-12-26T19:35:30.575356,NBA,Trail Blazers vs. Wizards,Wizards,59.5
+2026-12-26T19:35:30.575367,NBA,Trail Blazers vs. Wizards: O/U 221.5,Over,86.0
+2026-12-26T19:35:30.575371,NBA,Trail Blazers vs. Wizards: O/U 221.5,Under,14.000000000000002
+2026-12-26T19:35:30.575379,NBA,Trail Blazers vs. Wizards: O/U 222.5,Over,83.5
+2026-12-26T19:35:30.575384,NBA,Trail Blazers vs. Wizards: O/U 222.5,Under,16.5
+2026-12-26T19:35:30.575397,NBA,Spread: Trail Blazers (-6.5),Trail Blazers,19.5
+2026-12-26T19:35:30.575401,NBA,Spread: Trail Blazers (-6.5),Wizards,80.5
+2026-12-26T19:35:30.575407,NBA,Trail Blazers vs. Wizards: O/U 223.5,Over,81.5
+2026-12-26T19:35:30.575410,NBA,Trail Blazers vs. Wizards: O/U 223.5,Under,18.5
+2026-12-26T19:35:30.792219,NFL,Bengals vs. Colts,Bengals,80.5
+2026-12-26T19:35:30.792235,NFL,Bengals vs. Colts,Colts,19.5
+2026-12-26T19:35:30.792243,NFL,Bengals vs. Colts: O/U 54.5,Over,47.5
+2026-12-26T19:35:30.792246,NFL,Bengals vs. Colts: O/U 54.5,Under,52.5
+2026-12-26T19:35:30.792253,NFL,Spread: Panthers (-2.5),Panthers,54.50000000000001
+2026-12-26T19:35:30.792256,NFL,Spread: Panthers (-2.5),Steelers,45.5
+2026-12-26T19:35:30.792263,NFL,Will the Green Bay Packers win the 2027 NFL league championship?,Yes,0.15
+2026-12-26T19:35:30.792267,NFL,Will the Green Bay Packers win the 2027 NFL league championship?,No,99.85000000000001
+2026-12-26T19:35:30.792274,NFL,Spread: Bengals (-9.5),Bengals,49.5
+2026-12-26T19:35:30.792277,NFL,Spread: Bengals (-9.5),Colts,50.5
+2026-12-26T19:35:30.992413,Premier League,Will Liverpool FC win on 2026-12-26?,Yes,0.05
+2026-12-26T19:35:30.992429,Premier League,Will Liverpool FC win on 2026-12-26?,No,99.95
+2026-12-26T19:35:30.992438,Premier League,Hull City AFC vs. Liverpool FC: O/U 3.5,Over,0.05
+2026-12-26T19:35:30.992441,Premier League,Hull City AFC vs. Liverpool FC: O/U 3.5,Under,99.95
+2026-12-26T19:35:30.992448,Premier League,Will Hull City AFC vs. Liverpool FC end in a draw?,Yes,99.95
+2026-12-26T19:35:30.992451,Premier League,Will Hull City AFC vs. Liverpool FC end in a draw?,No,0.05
+2026-12-26T19:35:30.992457,Premier League,Will Hull City AFC win on 2026-12-26?,Yes,0.05
+2026-12-26T19:35:30.992460,Premier League,Will Hull City AFC win on 2026-12-26?,No,99.95
+2026-12-26T19:35:30.992466,Premier League,Hull City AFC vs. Liverpool FC: O/U 2.5,Over,0.05
+2026-12-26T19:35:30.992469,Premier League,Hull City AFC vs. Liverpool FC: O/U 2.5,Under,99.95
+2026-12-26T19:35:31.194739,Champions League,Will Paris Saint-Germain win the 2026-27 UEFA Champions League Championship?,Yes,14.499999999999998
+2026-12-26T19:35:31.194762,Champions League,Will Paris Saint-Germain win the 2026-27 UEFA Champions League Championship?,No,85.5
+2026-12-26T19:35:31.194779,Champions League,Will Real Madrid win the 2026-27 UEFA Champions League Championship?,Yes,19.5
+2026-12-26T19:35:31.194787,Champions League,Will Real Madrid win the 2026-27 UEFA Champions League Championship?,No,80.5
+2026-12-26T19:35:31.194800,Champions League,Will Como win the 2026-27 UEFA Champions League Championship?,Yes,1.6500000000000001
+2026-12-26T19:35:31.194808,Champions League,Will Como win the 2026-27 UEFA Champions League Championship?,No,98.35000000000001
+2026-12-26T19:35:31.194824,Champions League,Will Napoli win the 2026-27 UEFA Champions League Championship?,Yes,0.25
+2026-12-26T19:35:31.194832,Champions League,Will Napoli win the 2026-27 UEFA Champions League Championship?,No,99.75
+2026-12-26T19:35:31.194846,Champions League,Will Lille win the 2026-27 UEFA Champions League Championship?,Yes,0.15
+2026-12-26T19:35:31.194853,Champions League,Will Lille win the 2026-27 UEFA Champions League Championship?,No,99.85000000000001
+2026-12-26T19:35:31.821583,MLB,Will the Milwaukee Brewers win the 2027 World Series?,Yes,12.0
+2026-12-26T19:35:31.821599,MLB,Will the Milwaukee Brewers win the 2027 World Series?,No,88.0
+2026-12-26T19:35:31.821607,MLB,Will the New York Yankees win the 2027 World Series?,Yes,11.0
+2026-12-26T19:35:31.821610,MLB,Will the New York Yankees win the 2027 World Series?,No,89.0
+2026-12-26T19:35:31.821617,MLB,Will the Los Angeles Dodgers win the 2027 World Series?,Yes,21.5
+2026-12-26T19:35:31.821621,MLB,Will the Los Angeles Dodgers win the 2027 World Series?,No,78.5
+2026-12-26T19:35:31.821627,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",Yes,50.0
+2026-12-26T19:35:31.821631,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",No,50.0
+2026-12-26T19:35:31.821637,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",Yes,40.0
+2026-12-26T19:35:31.821640,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",No,60.0

@@ -58849,3 +58849,53 @@ fecha_hora,liga,pregunta,opcion,probabilidad
 2026-12-26T19:35:31.821631,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",No,50.0
 2026-12-26T19:35:31.821637,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",Yes,40.0
 2026-12-26T19:35:31.821640,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",No,60.0
+2026-12-26T23:27:14.410722,NBA,Pelicans vs. Nets,Pelicans,33.5
+2026-12-26T23:27:14.410750,NBA,Pelicans vs. Nets,Nets,66.5
+2026-12-26T23:27:14.410762,NBA,Grizzlies vs. Clippers,Grizzlies,78.5
+2026-12-26T23:27:14.410766,NBA,Grizzlies vs. Clippers,Clippers,21.5
+2026-12-26T23:27:14.410774,NBA,Pacers vs. Jazz,Pacers,89.5
+2026-12-26T23:27:14.410779,NBA,Pacers vs. Jazz,Jazz,10.5
+2026-12-26T23:27:14.410792,NBA,Pelicans vs. Nets: O/U 223.5,Over,35.5
+2026-12-26T23:27:14.410796,NBA,Pelicans vs. Nets: O/U 223.5,Under,64.5
+2026-12-26T23:27:14.410804,NBA,Pelicans vs. Nets: O/U 224.5,Over,33.5
+2026-12-26T23:27:14.410808,NBA,Pelicans vs. Nets: O/U 224.5,Under,66.5
+2026-12-26T23:27:14.522609,NFL,Bengals vs. Colts,Bengals,94.5
+2026-12-26T23:27:14.522622,NFL,Bengals vs. Colts,Colts,5.5
+2026-12-26T23:27:14.522630,NFL,Spread: Bengals (-7.5),Bengals,79.0
+2026-12-26T23:27:14.522633,NFL,Spread: Bengals (-7.5),Colts,21.0
+2026-12-26T23:27:14.522640,NFL,Spread: Bengals (-9.5),Bengals,73.5
+2026-12-26T23:27:14.522642,NFL,Spread: Bengals (-9.5),Colts,26.5
+2026-12-26T23:27:14.522649,NFL,Bengals vs. Colts: O/U 54.5,Over,89.5
+2026-12-26T23:27:14.522652,NFL,Bengals vs. Colts: O/U 54.5,Under,10.5
+2026-12-26T23:27:14.522658,NFL,Bengals vs. Colts: O/U 52.5,Over,93.5
+2026-12-26T23:27:14.522661,NFL,Bengals vs. Colts: O/U 52.5,Under,6.5
+2026-12-26T23:27:14.648044,Premier League,Newcastle United FC vs. Manchester City FC: O/U 10.5 Total Corners,Over,48.5
+2026-12-26T23:27:14.648056,Premier League,Newcastle United FC vs. Manchester City FC: O/U 10.5 Total Corners,Under,51.5
+2026-12-26T23:27:14.648066,Premier League,Exact Score: Newcastle United FC 1 - 2 Manchester City FC?,Yes,99.95
+2026-12-26T23:27:14.648071,Premier League,Exact Score: Newcastle United FC 1 - 2 Manchester City FC?,No,0.05
+2026-12-26T23:27:14.648079,Premier League,Will Arsenal FC win on 2026-12-27?,Yes,70.5
+2026-12-26T23:27:14.648083,Premier League,Will Arsenal FC win on 2026-12-27?,No,29.5
+2026-12-26T23:27:14.648091,Premier League,Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 1.5,Over,78.5
+2026-12-26T23:27:14.648095,Premier League,Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 1.5,Under,21.5
+2026-12-26T23:27:14.648103,Premier League,Exact Score: Any Other Score?,Yes,22.5
+2026-12-26T23:27:14.648106,Premier League,Exact Score: Any Other Score?,No,77.5
+2026-12-26T23:27:14.773396,Champions League,Will Paris Saint-Germain win the 2026-27 UEFA Champions League Championship?,Yes,14.499999999999998
+2026-12-26T23:27:14.773416,Champions League,Will Paris Saint-Germain win the 2026-27 UEFA Champions League Championship?,No,85.5
+2026-12-26T23:27:14.773426,Champions League,Will Real Madrid win the 2026-27 UEFA Champions League Championship?,Yes,19.5
+2026-12-26T23:27:14.773430,Champions League,Will Real Madrid win the 2026-27 UEFA Champions League Championship?,No,80.5
+2026-12-26T23:27:14.773438,Champions League,Will Como win the 2026-27 UEFA Champions League Championship?,Yes,1.6500000000000001
+2026-12-26T23:27:14.773443,Champions League,Will Como win the 2026-27 UEFA Champions League Championship?,No,98.35000000000001
+2026-12-26T23:27:14.773451,Champions League,Will Napoli win the 2026-27 UEFA Champions League Championship?,Yes,0.25
+2026-12-26T23:27:14.773455,Champions League,Will Napoli win the 2026-27 UEFA Champions League Championship?,No,99.75
+2026-12-26T23:27:14.773462,Champions League,Will Lille win the 2026-27 UEFA Champions League Championship?,Yes,0.15
+2026-12-26T23:27:14.773466,Champions League,Will Lille win the 2026-27 UEFA Champions League Championship?,No,99.85000000000001
+2026-12-26T23:27:14.942879,MLB,Will the Milwaukee Brewers win the 2027 World Series?,Yes,12.0
+2026-12-26T23:27:14.942905,MLB,Will the Milwaukee Brewers win the 2027 World Series?,No,88.0
+2026-12-26T23:27:14.942922,MLB,Will the New York Yankees win the 2027 World Series?,Yes,11.0
+2026-12-26T23:27:14.942929,MLB,Will the New York Yankees win the 2027 World Series?,No,89.0
+2026-12-26T23:27:14.942942,MLB,Will the Detroit Tigers win the 2027 World Series?,Yes,5.45
+2026-12-26T23:27:14.942950,MLB,Will the Detroit Tigers win the 2027 World Series?,No,94.55
+2026-12-26T23:27:14.942958,MLB,Will the Houston Astros win the 2027 World Series?,Yes,6.4
+2026-12-26T23:27:14.942962,MLB,Will the Houston Astros win the 2027 World Series?,No,93.60000000000001
+2026-12-26T23:27:14.942969,MLB,Will the Cleveland Guardians win the 2027 World Series?,Yes,23.0
+2026-12-26T23:27:14.942972,MLB,Will the Cleveland Guardians win the 2027 World Series?,No,77.0

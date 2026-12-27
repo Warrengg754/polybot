@@ -59049,3 +59049,53 @@ fecha_hora,liga,pregunta,opcion,probabilidad
 2026-12-27T16:51:29.696219,MLB,Will the Tampa Bay Rays win the 2027 World Series?,No,94.5
 2026-12-27T16:51:29.696226,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",Yes,50.0
 2026-12-27T16:51:29.696229,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",No,50.0
+2026-12-27T21:17:21.661197,NBA,Thunder vs. Rockets,Thunder,20.5
+2026-12-27T21:17:21.661231,NBA,Thunder vs. Rockets,Rockets,79.5
+2026-12-27T21:17:21.661241,NBA,Spread: Rockets (-17.5),Rockets,23.5
+2026-12-27T21:17:21.661244,NBA,Spread: Rockets (-17.5),Thunder,76.5
+2026-12-27T21:17:21.661250,NBA,Hawks vs. Spurs,Hawks,39.5
+2026-12-27T21:17:21.661255,NBA,Hawks vs. Spurs,Spurs,60.5
+2026-12-27T21:17:21.661268,NBA,Pacers vs. Nuggets,Pacers,19.5
+2026-12-27T21:17:21.661271,NBA,Pacers vs. Nuggets,Nuggets,80.5
+2026-12-27T21:17:21.661278,NBA,Thunder vs. Rockets: O/U 220.5,Over,41.5
+2026-12-27T21:17:21.661281,NBA,Thunder vs. Rockets: O/U 220.5,Under,58.5
+2026-12-27T21:17:21.892146,NFL,49ers vs. Chiefs,49ers,51.5
+2026-12-27T21:17:21.892166,NFL,49ers vs. Chiefs,Chiefs,48.5
+2026-12-27T21:17:21.892174,NFL,Patriots vs. Jets,Patriots,0.05
+2026-12-27T21:17:21.892177,NFL,Patriots vs. Jets,Jets,99.95
+2026-12-27T21:17:21.892183,NFL,Browns vs. Ravens,Browns,61.150000000000006
+2026-12-27T21:17:21.892187,NFL,Browns vs. Ravens,Ravens,38.85
+2026-12-27T21:17:21.892193,NFL,Cardinals vs. Saints,Cardinals,0.05
+2026-12-27T21:17:21.892196,NFL,Cardinals vs. Saints,Saints,99.95
+2026-12-27T21:17:21.892202,NFL,Buccaneers vs. Falcons,Buccaneers,99.95
+2026-12-27T21:17:21.892205,NFL,Buccaneers vs. Falcons,Falcons,0.05
+2026-12-27T21:17:22.110639,Premier League,Will Manchester United be relegated from the 2026-27 Premier League?,Yes,11.75
+2026-12-27T21:17:22.110660,Premier League,Will Manchester United be relegated from the 2026-27 Premier League?,No,88.25
+2026-12-27T21:17:22.110668,Premier League,Will Coventry City FC win on 2027-01-02?,Yes,8.5
+2026-12-27T21:17:22.110672,Premier League,Will Coventry City FC win on 2027-01-02?,No,91.5
+2026-12-27T21:17:22.110678,Premier League,Will Ipswich Town FC win on 2027-01-02?,Yes,6.0
+2026-12-27T21:17:22.110681,Premier League,Will Ipswich Town FC win on 2027-01-02?,No,94.0
+2026-12-27T21:17:22.110687,Premier League,Crystal Palace FC vs. Arsenal FC: 1st Half O/U 4.5 Total Corners,Over,0.25
+2026-12-27T21:17:22.110690,Premier League,Crystal Palace FC vs. Arsenal FC: 1st Half O/U 4.5 Total Corners,Under,99.75
+2026-12-27T21:17:22.110697,Premier League,Will Manchester United FC win on 2026-12-30?,Yes,61.5
+2026-12-27T21:17:22.110700,Premier League,Will Manchester United FC win on 2026-12-30?,No,38.5
+2026-12-27T21:17:22.315180,Champions League,Will Bayern Munich win the 2026-27 UEFA Champions League Championship?,Yes,8.5
+2026-12-27T21:17:22.315201,Champions League,Will Bayern Munich win the 2026-27 UEFA Champions League Championship?,No,91.5
+2026-12-27T21:17:22.315209,Champions League,Will Como win the 2026-27 UEFA Champions League Championship?,Yes,1.6500000000000001
+2026-12-27T21:17:22.315214,Champions League,Will Como win the 2026-27 UEFA Champions League Championship?,No,98.35000000000001
+2026-12-27T21:17:22.315222,Champions League,Will Liverpool win the 2026-27 UEFA Champions League Championship?,Yes,3.95
+2026-12-27T21:17:22.315225,Champions League,Will Liverpool win the 2026-27 UEFA Champions League Championship?,No,96.05
+2026-12-27T21:17:22.315232,Champions League,Will Roma win the 2026-27 UEFA Champions League Championship?,Yes,0.8
+2026-12-27T21:17:22.315235,Champions League,Will Roma win the 2026-27 UEFA Champions League Championship?,No,99.2
+2026-12-27T21:17:22.315241,Champions League,Will Paris Saint-Germain win the 2026-27 UEFA Champions League Championship?,Yes,14.499999999999998
+2026-12-27T21:17:22.315248,Champions League,Will Paris Saint-Germain win the 2026-27 UEFA Champions League Championship?,No,85.5
+2026-12-27T21:17:22.970016,MLB,Will the Detroit Tigers win the 2027 World Series?,Yes,7.000000000000001
+2026-12-27T21:17:22.970037,MLB,Will the Detroit Tigers win the 2027 World Series?,No,93.0
+2026-12-27T21:17:22.970045,MLB,Will the Houston Astros win the 2027 World Series?,Yes,3.0
+2026-12-27T21:17:22.970049,MLB,Will the Houston Astros win the 2027 World Series?,No,97.0
+2026-12-27T21:17:22.970055,MLB,Will the Cleveland Guardians win the 2027 World Series?,Yes,6.0
+2026-12-27T21:17:22.970058,MLB,Will the Cleveland Guardians win the 2027 World Series?,No,94.0
+2026-12-27T21:17:22.970064,MLB,Will the Tampa Bay Rays win the 2027 World Series?,Yes,6.5
+2026-12-27T21:17:22.970067,MLB,Will the Tampa Bay Rays win the 2027 World Series?,No,93.5
+2026-12-27T21:17:22.970073,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",Yes,49.5
+2026-12-27T21:17:22.970076,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",No,50.5

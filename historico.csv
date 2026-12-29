@@ -59299,3 +59299,53 @@ fecha_hora,liga,pregunta,opcion,probabilidad
 2026-12-29T02:50:41.097164,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",No,50.5
 2026-12-29T02:50:41.097170,MLB,"Will the 2027 MLB regular season begin by May 31, 2027?",Yes,49.5
 2026-12-29T02:50:41.097173,MLB,"Will the 2027 MLB regular season begin by May 31, 2027?",No,50.5
+2026-12-29T10:35:56.523132,NBA,Will Denver Nuggets win the 2027 NBA Finals?,Yes,3.5999999999999996
+2026-12-29T10:35:56.523168,NBA,Will Denver Nuggets win the 2027 NBA Finals?,No,96.39999999999999
+2026-12-29T10:35:56.523178,NBA,Bucks vs. Thunder,Bucks,15.5
+2026-12-29T10:35:56.523182,NBA,Bucks vs. Thunder,Thunder,84.5
+2026-12-29T10:35:56.523188,NBA,Will Golden State Warriors win the 2027 NBA Finals?,Yes,1.4000000000000001
+2026-12-29T10:35:56.523196,NBA,Will Golden State Warriors win the 2027 NBA Finals?,No,98.6
+2026-12-29T10:35:56.523209,NBA,Heat vs. Mavericks,Heat,52.5
+2026-12-29T10:35:56.523212,NBA,Heat vs. Mavericks,Mavericks,47.5
+2026-12-29T10:35:56.523218,NBA,Spurs vs. Grizzlies,Spurs,63.5
+2026-12-29T10:35:56.523221,NBA,Spurs vs. Grizzlies,Grizzlies,36.5
+2026-12-29T10:35:56.665323,NFL,Will the Washington Commanders win the 2027 NFL league championship?,Yes,0.15
+2026-12-29T10:35:56.665344,NFL,Will the Washington Commanders win the 2027 NFL league championship?,No,99.85000000000001
+2026-12-29T10:35:56.665353,NFL,Will the Detroit Lions win the 2027 NFL league championship?,Yes,5.55
+2026-12-29T10:35:56.665357,NFL,Will the Detroit Lions win the 2027 NFL league championship?,No,94.45
+2026-12-29T10:35:56.665364,NFL,Will Jaxson Smith-Njigba win the 2026 NFL MVP?,Yes,9.65
+2026-12-29T10:35:56.665367,NFL,Will Jaxson Smith-Njigba win the 2026 NFL MVP?,No,90.35
+2026-12-29T10:35:56.665374,NFL,Will Washington Commanders win the 2026 NFC East?,Yes,18.95
+2026-12-29T10:35:56.665377,NFL,Will Washington Commanders win the 2026 NFC East?,No,81.05
+2026-12-29T10:35:56.665383,NFL,Will Brock Purdy win the 2026 NFL MVP?,Yes,66.14999999999999
+2026-12-29T10:35:56.665386,NFL,Will Brock Purdy win the 2026 NFL MVP?,No,33.85
+2026-12-29T10:35:56.813429,Premier League,Will Leeds United FC win on 2026-12-29?,Yes,54.50000000000001
+2026-12-29T10:35:56.813458,Premier League,Will Leeds United FC win on 2026-12-29?,No,45.5
+2026-12-29T10:35:56.813470,Premier League,Exact Score: Any Other Score?,Yes,25.0
+2026-12-29T10:35:56.813475,Premier League,Exact Score: Any Other Score?,No,75.0
+2026-12-29T10:35:56.813483,Premier League,Will Manchester City FC win on 2026-12-29?,Yes,60.5
+2026-12-29T10:35:56.813489,Premier League,Will Manchester City FC win on 2026-12-29?,No,39.5
+2026-12-29T10:35:56.813498,Premier League,Exact Score: Any Other Score?,Yes,25.0
+2026-12-29T10:35:56.813502,Premier League,Exact Score: Any Other Score?,No,75.0
+2026-12-29T10:35:56.813511,Premier League,Will Newcastle United FC win on 2026-12-30?,Yes,45.5
+2026-12-29T10:35:56.813516,Premier League,Will Newcastle United FC win on 2026-12-30?,No,54.50000000000001
+2026-12-29T10:35:56.964916,Champions League,Will Borussia Dortmund win the 2026-27 UEFA Champions League Championship?,Yes,1.5
+2026-12-29T10:35:56.964937,Champions League,Will Borussia Dortmund win the 2026-27 UEFA Champions League Championship?,No,98.5
+2026-12-29T10:35:56.964946,Champions League,Will Atlético Madrid win the 2026-27 UEFA Champions League Championship?,Yes,1.7999999999999998
+2026-12-29T10:35:56.964954,Champions League,Will Atlético Madrid win the 2026-27 UEFA Champions League Championship?,No,98.2
+2026-12-29T10:35:56.964961,Champions League,Will Liverpool win the 2026-27 UEFA Champions League Championship?,Yes,4.15
+2026-12-29T10:35:56.964964,Champions League,Will Liverpool win the 2026-27 UEFA Champions League Championship?,No,95.85000000000001
+2026-12-29T10:35:56.964972,Champions League,Will Barcelona win the 2026-27 UEFA Champions League Championship?,Yes,22.5
+2026-12-29T10:35:56.964975,Champions League,Will Barcelona win the 2026-27 UEFA Champions League Championship?,No,77.5
+2026-12-29T10:35:56.964981,Champions League,Will Aston Villa win the 2026-27 UEFA Champions League Championship?,Yes,1.2
+2026-12-29T10:35:56.964984,Champions League,Will Aston Villa win the 2026-27 UEFA Champions League Championship?,No,98.8
+2026-12-29T10:35:57.452721,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",Yes,48.0
+2026-12-29T10:35:57.452748,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",No,52.0
+2026-12-29T10:35:57.452759,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",Yes,48.0
+2026-12-29T10:35:57.452764,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",No,52.0
+2026-12-29T10:35:57.452774,MLB,"Will the 2027 MLB regular season begin by July 12, 2027?",Yes,48.0
+2026-12-29T10:35:57.452779,MLB,"Will the 2027 MLB regular season begin by July 12, 2027?",No,52.0
+2026-12-29T10:35:57.452789,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",Yes,48.0
+2026-12-29T10:35:57.452794,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",No,52.0
+2026-12-29T10:35:57.452804,MLB,"Will the 2027 MLB regular season begin by May 31, 2027?",Yes,48.0
+2026-12-29T10:35:57.452809,MLB,"Will the 2027 MLB regular season begin by May 31, 2027?",No,52.0

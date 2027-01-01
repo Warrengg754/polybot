@@ -59899,3 +59899,53 @@ fecha_hora,liga,pregunta,opcion,probabilidad
 2027-01-01T12:25:12.382838,MLB,"Will the 2027 MLB regular season begin by July 12, 2027?",No,50.0
 2027-01-01T12:25:12.382842,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",Yes,50.0
 2027-01-01T12:25:12.382844,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",No,50.0
+2027-01-01T20:17:33.666376,NBA,Spurs vs. Wizards,Spurs,82.5
+2027-01-01T20:17:33.666415,NBA,Spurs vs. Wizards,Wizards,17.5
+2027-01-01T20:17:33.666422,NBA,76ers vs. Bucks,76ers,83.5
+2027-01-01T20:17:33.666425,NBA,76ers vs. Bucks,Bucks,16.5
+2027-01-01T20:17:33.666430,NBA,Celtics vs. Jazz,Celtics,72.5
+2027-01-01T20:17:33.666434,NBA,Celtics vs. Jazz,Jazz,27.500000000000004
+2027-01-01T20:17:33.666445,NBA,Will Phoenix Suns win the 2027 NBA Finals?,Yes,0.35000000000000003
+2027-01-01T20:17:33.666448,NBA,Will Phoenix Suns win the 2027 NBA Finals?,No,99.65
+2027-01-01T20:17:33.666454,NBA,Magic vs. Pistons,Magic,30.5
+2027-01-01T20:17:33.666456,NBA,Magic vs. Pistons,Pistons,69.5
+2027-01-01T20:17:33.861100,NFL,Giants vs. Cowboys,Giants,41.5
+2027-01-01T20:17:33.861119,NFL,Giants vs. Cowboys,Cowboys,58.5
+2027-01-01T20:17:33.861125,NFL,Will Jaxon Smith-Njigba win the 2026 NFL Offensive Player of the Year award for the 2026-27 NFL season?,Yes,70.5
+2027-01-01T20:17:33.861128,NFL,Will Jaxon Smith-Njigba win the 2026 NFL Offensive Player of the Year award for the 2026-27 NFL season?,No,29.5
+2027-01-01T20:17:33.861133,NFL,Chiefs vs. Chargers,Chiefs,78.5
+2027-01-01T20:17:33.861135,NFL,Chiefs vs. Chargers,Chargers,21.5
+2027-01-01T20:17:33.861140,NFL,Will the Buffalo Bills win the 2027 NFL league championship?,Yes,21.5
+2027-01-01T20:17:33.861143,NFL,Will the Buffalo Bills win the 2027 NFL league championship?,No,78.5
+2027-01-01T20:17:33.861148,NFL,Will the Cincinnati Bengals win the 2027 NFL league championship?,Yes,4.25
+2027-01-01T20:17:33.861150,NFL,Will the Cincinnati Bengals win the 2027 NFL league championship?,No,95.75
+2027-01-01T20:17:34.053528,Premier League,Will Leeds United FC win on 2027-01-01?,Yes,77.5
+2027-01-01T20:17:34.053547,Premier League,Will Leeds United FC win on 2027-01-01?,No,22.5
+2027-01-01T20:17:34.053556,Premier League,Will Everton FC win on 2027-01-01?,Yes,6.5
+2027-01-01T20:17:34.053558,Premier League,Will Everton FC win on 2027-01-01?,No,93.5
+2027-01-01T20:17:34.053563,Premier League,Leeds United FC vs. Everton FC: O/U 2.5,Over,62.5
+2027-01-01T20:17:34.053566,Premier League,Leeds United FC vs. Everton FC: O/U 2.5,Under,37.5
+2027-01-01T20:17:34.053570,Premier League,Spread: Leeds United FC (-2.5),Leeds United FC,23.5
+2027-01-01T20:17:34.053573,Premier League,Spread: Leeds United FC (-2.5),Everton FC,76.5
+2027-01-01T20:17:34.053578,Premier League,Spread: Leeds United FC (-1.5),Leeds United FC,49.5
+2027-01-01T20:17:34.053580,Premier League,Spread: Leeds United FC (-1.5),Everton FC,50.5
+2027-01-01T20:17:34.238235,Champions League,Will Club Brugge win the 2026-27 UEFA Champions League Championship?,Yes,0.15
+2027-01-01T20:17:34.238252,Champions League,Will Club Brugge win the 2026-27 UEFA Champions League Championship?,No,99.85000000000001
+2027-01-01T20:17:34.238260,Champions League,Will Real Madrid win the 2026-27 UEFA Champions League Championship?,Yes,19.5
+2027-01-01T20:17:34.238264,Champions League,Will Real Madrid win the 2026-27 UEFA Champions League Championship?,No,80.5
+2027-01-01T20:17:34.238269,Champions League,Will Real Madrid finish first in UCL league phase?,Yes,91.0
+2027-01-01T20:17:34.238271,Champions League,Will Real Madrid finish first in UCL league phase?,No,9.0
+2027-01-01T20:17:34.238276,Champions League,Will Barcelona win the 2026-27 UEFA Champions League Championship?,Yes,22.5
+2027-01-01T20:17:34.238278,Champions League,Will Barcelona win the 2026-27 UEFA Champions League Championship?,No,77.5
+2027-01-01T20:17:34.238283,Champions League,Will Manchester United win the 2026-27 UEFA Champions League Championship?,Yes,1.05
+2027-01-01T20:17:34.238286,Champions League,Will Manchester United win the 2026-27 UEFA Champions League Championship?,No,98.95
+2027-01-01T20:17:34.914834,MLB,Will more than 600 games be played in the 2027 MLB regular season?,Yes,82.5
+2027-01-01T20:17:34.914853,MLB,Will more than 600 games be played in the 2027 MLB regular season?,No,17.5
+2027-01-01T20:17:34.914860,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",Yes,50.0
+2027-01-01T20:17:34.914863,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",No,50.0
+2027-01-01T20:17:34.914868,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",Yes,50.0
+2027-01-01T20:17:34.914870,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",No,50.0
+2027-01-01T20:17:34.914875,MLB,"Will the 2027 MLB regular season begin by July 12, 2027?",Yes,50.0
+2027-01-01T20:17:34.914877,MLB,"Will the 2027 MLB regular season begin by July 12, 2027?",No,50.0
+2027-01-01T20:17:34.914881,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",Yes,50.0
+2027-01-01T20:17:34.914883,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",No,50.0

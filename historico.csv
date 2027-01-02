@@ -59999,3 +59999,53 @@ fecha_hora,liga,pregunta,opcion,probabilidad
 2027-01-02T01:28:22.166519,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",No,50.0
 2027-01-02T01:28:22.166528,MLB,"Will the 2027 MLB regular season begin by May 31, 2027?",Yes,50.0
 2027-01-02T01:28:22.166533,MLB,"Will the 2027 MLB regular season begin by May 31, 2027?",No,50.0
+2027-01-02T08:21:52.160961,NBA,Will Atlanta Hawks win the 2027 NBA Finals?,Yes,1.15
+2027-01-02T08:21:52.160995,NBA,Will Atlanta Hawks win the 2027 NBA Finals?,No,98.85000000000001
+2027-01-02T08:21:52.161002,NBA,Will Portland Trail Blazers win the 2027 NBA Finals?,Yes,1.05
+2027-01-02T08:21:52.161005,NBA,Will Portland Trail Blazers win the 2027 NBA Finals?,No,98.95
+2027-01-02T08:21:52.161009,NBA,Mavericks vs. Hawks,Mavericks,33.5
+2027-01-02T08:21:52.161013,NBA,Mavericks vs. Hawks,Hawks,66.5
+2027-01-02T08:21:52.161023,NBA,Will Dallas Mavericks win the 2027 NBA Finals?,Yes,1.35
+2027-01-02T08:21:52.161025,NBA,Will Dallas Mavericks win the 2027 NBA Finals?,No,98.65
+2027-01-02T08:21:52.161029,NBA,Will Oklahoma City Thunder win the 2027 NBA Finals?,Yes,5.5
+2027-01-02T08:21:52.161031,NBA,Will Oklahoma City Thunder win the 2027 NBA Finals?,No,94.5
+2027-01-02T08:21:52.296185,NFL,Will Jaxon Smith-Njigba win the 2026 NFL Offensive Player of the Year award for the 2026-27 NFL season?,Yes,68.5
+2027-01-02T08:21:52.296205,NFL,Will Jaxon Smith-Njigba win the 2026 NFL Offensive Player of the Year award for the 2026-27 NFL season?,No,31.5
+2027-01-02T08:21:52.296211,NFL,Giants vs. Cowboys,Giants,41.5
+2027-01-02T08:21:52.296213,NFL,Giants vs. Cowboys,Cowboys,58.5
+2027-01-02T08:21:52.296217,NFL,Chiefs vs. Chargers,Chiefs,77.5
+2027-01-02T08:21:52.296218,NFL,Chiefs vs. Chargers,Chargers,22.5
+2027-01-02T08:21:52.296222,NFL,Commanders vs. Jaguars,Commanders,26.5
+2027-01-02T08:21:52.296224,NFL,Commanders vs. Jaguars,Jaguars,73.5
+2027-01-02T08:21:52.296228,NFL,Bills vs. Dolphins,Bills,91.5
+2027-01-02T08:21:52.296247,NFL,Bills vs. Dolphins,Dolphins,8.5
+2027-01-02T08:21:52.419616,Premier League,Will Ipswich Town FC win on 2027-01-02?,Yes,4.25
+2027-01-02T08:21:52.419637,Premier League,Will Ipswich Town FC win on 2027-01-02?,No,95.75
+2027-01-02T08:21:52.419642,Premier League,Will Manchester United FC win on 2027-01-02?,Yes,23.5
+2027-01-02T08:21:52.419644,Premier League,Will Manchester United FC win on 2027-01-02?,No,76.5
+2027-01-02T08:21:52.419648,Premier League,Arsenal FC vs. Ipswich Town FC: O/U 3.5,Over,39.5
+2027-01-02T08:21:52.419650,Premier League,Arsenal FC vs. Ipswich Town FC: O/U 3.5,Under,60.5
+2027-01-02T08:21:52.419654,Premier League,Will AFC Bournemouth win on 2027-01-02?,Yes,45.5
+2027-01-02T08:21:52.419656,Premier League,Will AFC Bournemouth win on 2027-01-02?,No,54.50000000000001
+2027-01-02T08:21:52.419660,Premier League,Will Arsenal FC win on 2027-01-02?,Yes,85.5
+2027-01-02T08:21:52.419662,Premier League,Will Arsenal FC win on 2027-01-02?,No,14.499999999999998
+2027-01-02T08:21:52.560038,Champions League,Will Club Brugge win the 2026-27 UEFA Champions League Championship?,Yes,0.15
+2027-01-02T08:21:52.560058,Champions League,Will Club Brugge win the 2026-27 UEFA Champions League Championship?,No,99.85000000000001
+2027-01-02T08:21:52.560065,Champions League,Will Roma finish last in UCL league phase?,Yes,0.8999999999999999
+2027-01-02T08:21:52.560068,Champions League,Will Roma finish last in UCL league phase?,No,99.1
+2027-01-02T08:21:52.560072,Champions League,Will Real Madrid win the 2026-27 UEFA Champions League Championship?,Yes,19.5
+2027-01-02T08:21:52.560075,Champions League,Will Real Madrid win the 2026-27 UEFA Champions League Championship?,No,80.5
+2027-01-02T08:21:52.560079,Champions League,Will Barcelona win the 2026-27 UEFA Champions League Championship?,Yes,22.5
+2027-01-02T08:21:52.560081,Champions League,Will Barcelona win the 2026-27 UEFA Champions League Championship?,No,77.5
+2027-01-02T08:21:52.560085,Champions League,Will Paris Saint-Germain win the 2026-27 UEFA Champions League Championship?,Yes,14.499999999999998
+2027-01-02T08:21:52.560088,Champions League,Will Paris Saint-Germain win the 2026-27 UEFA Champions League Championship?,No,85.5
+2027-01-02T08:21:53.072509,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",Yes,50.0
+2027-01-02T08:21:53.072530,MLB,"Will the 2027 MLB regular season begin by August 31, 2027?",No,50.0
+2027-01-02T08:21:53.072535,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",Yes,50.0
+2027-01-02T08:21:53.072537,MLB,"Will the 2027 MLB regular season begin by July 31, 2027?",No,50.0
+2027-01-02T08:21:53.072541,MLB,"Will the 2027 MLB regular season begin by July 12, 2027?",Yes,50.0
+2027-01-02T08:21:53.072543,MLB,"Will the 2027 MLB regular season begin by July 12, 2027?",No,50.0
+2027-01-02T08:21:53.072546,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",Yes,50.0
+2027-01-02T08:21:53.072548,MLB,"Will the 2027 MLB regular season begin by June 30, 2027?",No,50.0
+2027-01-02T08:21:53.072552,MLB,"Will the 2027 MLB regular season begin by May 31, 2027?",Yes,50.0
+2027-01-02T08:21:53.072553,MLB,"Will the 2027 MLB regular season begin by May 31, 2027?",No,50.0
